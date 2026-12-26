@@ -6,7 +6,7 @@ Esta branch usa a IA gratuita da Cloudflare quando encontra as duas chaves dela.
 |---|---|
 | Tela e busca | Streamlit Community Cloud |
 | Resposta e vetor da pergunta | Cloudflare Workers AI: Gemma 4 26B e bge-m3 |
-| Perguntas prontas | Gravadas em `resposta/prontas.json`, sem usar IA na hora |
+| Perguntas prontas | Gravadas em `resposta/prontas.json`, escritas antes pela mesma IA |
 
 **Custo.** O plano gratuito da Cloudflare dá 10 mil unidades de uso por dia, e passar disso gera erro, não cobrança.
 A tela avisa e as perguntas prontas continuam funcionando. Se algum cadastro pedir cartão, pare: a regra do projeto é custo zero.
@@ -33,10 +33,11 @@ Nunca escreva a chave em outro arquivo, em uma conversa ou em um commit.
 `dados/publico_ajuste.sqlite` traz o texto dos editais sem nomes, CPF, matrícula nem e-mail de servidores.
 Ele é feito por `busca/publicar.py`, com uma lista conferida à mão que fica fora do repositório. `busca/testar_publico.py` confere o resultado.
 
-## O que ainda não foi medido
+## O que já foi conferido
 
-- Se a Cloudflare de verdade aceita o pedido. Os testes usam um servidor falso.
-- A qualidade das respostas do Gemma 4. As notas do README são do Qwen local.
-- Se os vetores do bge-m3 da Cloudflare combinam com os nossos, feitos no Ollama.
+- A Cloudflare aceita o pedido, e os vetores dela são iguais aos nossos.
+- Nas 60 perguntas de ajuste, 39 das 49 respostas de texto saíram certas. O detalhe está no [EVALS](EVALS.md).
 
-Com a chave no ambiente, `python resposta/medir.py ajuste` responde as 60 perguntas para correção.
+**Não medido ainda:** o funcionamento no Streamlit Cloud e a nota nos quatro editais do teste final.
+
+Com a chave no ambiente, `python resposta/medir.py ajuste` repete as 60 perguntas.

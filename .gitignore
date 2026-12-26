@@ -9,6 +9,7 @@ dados/texto/
 
 # Respostas brutas: podem copiar nomes. A versão limpa tem o número da medida no nome
 resposta/respostas-ajuste.json
+resposta/respostas-ajuste-nuvem.json
 *.pdf
 *.sqlite
 # exceção: o índice sem nomes de pessoas, feito por busca/publicar.py

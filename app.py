@@ -113,14 +113,14 @@ with sobre:
 3. **Uma IA gratuita**, que roda {onde}, escreve a resposta e aponta o trecho usado.
 4. **O programa confere** se os números da resposta estão no trecho. Se não estiverem, ele avisa.
 
-**O que já foi medido**, com a versão que roda no computador
+**O que já foi medido**
 
 | Parte | Resultado |
 |---|---|
 | Escolher o caminho certo | 56 de 60 perguntas inéditas |
 | Achar todos os trechos necessários | 29 de 40 perguntas de ajuste |
-| Resposta certa e completa, primeira versão | 24 de 49 perguntas de ajuste |
-| Resposta certa e completa, versão atual | 28 de 49 perguntas de ajuste |
+| Resposta certa e completa, IA no computador (Qwen3 4B) | 28 de 49 perguntas de ajuste |
+| Resposta certa e completa, IA na Cloudflare (Gemma 4 26B) | 39 de 49 perguntas de ajuste |
 
 O programa apoia a leitura. Ele não dá parecer jurídico.
 """)

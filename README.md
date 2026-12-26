@@ -64,7 +64,8 @@ São 100 perguntas com gabarito: 60 para ajustar o programa e 40 guardadas para 
 | Escolher o caminho certo | 56 de 60 frases inéditas |
 | Trazer todos os trechos necessários | 29 de 40 perguntas de ajuste |
 | Resposta certa e completa, primeira versão | 24 de 49 perguntas de ajuste |
-| Resposta certa e completa, versão atual | 28 de 49 perguntas de ajuste |
+| Resposta certa e completa, versão atual no computador (Qwen3 4B) | 28 de 49 perguntas de ajuste |
+| Resposta certa e completa, versão online (Gemma 4 26B) | 39 de 49 perguntas de ajuste |
 | Teste final, nos quatro editais guardados | não rodou ainda |
 
 **Onde ele falha:** regras espalhadas em mais de um lugar e tabelas dentro do PDF. A conferência por código pega número trocado,

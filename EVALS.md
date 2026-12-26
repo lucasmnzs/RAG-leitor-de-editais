@@ -113,6 +113,40 @@ Elas estão em `resposta/notas-ajuste-v2.json`, e as respostas, sem dados pessoa
 
 A resposta típica levou 28 segundos (de 12 a 60).
 
+## A resposta escrita, versão online
+
+O mesmo programa, com o Gemma 4 26B na Cloudflare no lugar do Qwen3 4B: **39 de 49 certas e completas**, contra 28.
+O Claude deu as notas sabendo qual IA respondeu, e o Lucas ainda não revisou. Elas estão em `resposta/notas-ajuste-nuvem-v1.json`.
+
+| Nota | Qwen3 4B, local | Gemma 4 26B, online |
+|---|---|---|
+| Certa e completa | 28 | 39 |
+| Incompleta | 9 | 7 |
+| Errada | 11 | 1 |
+| Recusou, mas a resposta existia | 0 | 1 |
+| Compara editais pelo texto, o que ele ainda não faz | 1 | 1 |
+
+| Tipo | Local | Online |
+|---|---|---|
+| Resposta direta no texto | 11 de 12 | 12 de 12 |
+| Escrita com outras palavras | 4 de 9 | 6 de 9 |
+| Resposta em mais de um lugar | 3 de 12 | 6 de 12 |
+| Tabela dentro do PDF | 4 de 6 | 6 de 6 |
+| Não está no edital | 6 de 9 | 9 de 9 |
+| Junta vários editais | 0 de 1 | 0 de 1 |
+
+- **Onze respostas melhoraram e nenhuma piorou.** Uma diferença assim por acaso seria rara (cerca de 1 em 1.000, teste de sinais).
+- **A busca é a mesma.** Os vetores da Cloudflare saíram iguais aos do computador em 11 trechos comparados. O ganho vem do modelo que escreve.
+- **A errada é a A06:** o consórcio em Serra do Mel. A retificação que proíbe é uma imagem que o programa não lê. A tela avisa que há uma página não lida.
+- **A conferência ainda falha:** das 8 erradas ou incompletas, as 8 apareceram como "conferida". As 3 marcadas com problema estavam certas.
+- **Velocidade:** a resposta típica levou 3,7 segundos (de 1,6 a 7,3), contra 28 no computador.
+- **Uso da cota:** cerca de 25 unidades por pergunta. A cota grátis de 10 mil por dia daria perto de 400 perguntas.
+
+São as perguntas usadas no ajuste. O teste final, com editais novos, ainda não rodou.
+
+**As 108 respostas prontas da tela não têm nota.** Foram escritas pela mesma IA: 95 conferidas pelo código, 7 com aviso e 6 "não encontrei".
+O Claude leu todas atrás de defeitos e comparou só algumas com o edital. Uma é fraca: na Ancine, "exige amostra?" recebeu "Sim", mas o edital só traz a regra geral.
+
 ## Como repetir
 
 Feito em 26/12/2026. Não usa modelo de IA.
