@@ -12,7 +12,7 @@ from perguntar import ia, responder
 conjunto = sys.argv[1]
 if conjunto == "teste":
     sys.exit("As perguntas do teste final só entram na etapa 6.")
-saida = Path(f"resposta/respostas-{conjunto}.json")
+saida = Path(f"resposta/respostas-{conjunto}{'-nuvem' if ia.online() else ''}.json")
 prontas = json.loads(saida.read_text(encoding="utf-8")) if saida.exists() else {}
 for n, q in enumerate(json.loads(Path(f"prova/{conjunto}.json").read_text(encoding="utf-8"))):
     if q["id"] in prontas:

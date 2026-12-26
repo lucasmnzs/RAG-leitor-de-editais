@@ -33,7 +33,7 @@ def montar(pergunta, edital, trechos):
     afirmacao = {"type": "object", "required": ["texto", "fonte"], "properties": {
         "texto": {"type": "string", "maxLength": 220}, "fonte": {"type": "integer", "enum": list(range(1, len(trechos) + 1))}}}
     # "encontrado" vem por último: no começo, o modelo decide antes de ler e quase sempre diz que não
-    return {"model": ia.MODELO, "stream": False, "think": False, "keep_alive": "2m", "options": OPCOES,
+    return {"model": ia.modelo(), "stream": False, "think": False, "keep_alive": "2m", "options": OPCOES,
             "format": {"type": "object", "required": ["afirmacoes", "resposta_curta", "encontrado"], "properties": {
                 "afirmacoes": {"type": "array", "maxItems": 4, "items": afirmacao},
                 "resposta_curta": {"type": "string", "minLength": 30, "maxLength": 350}, "encontrado": {"type": "boolean"}}},
@@ -131,7 +131,7 @@ def responder(conjunto, pergunta, cache=None, edital=None):
     if len(rota["editais"]) > 1:
         return {"rota": rota, "texto": "Ainda não comparo editais pelo texto. Pergunte de um edital por vez.", "avisos": []}
     edital = rota["editais"][0]
-    r = pelo_texto(sqlite3.connect(RAIZ / f"dados/indice_{conjunto}.sqlite"), conjunto, pergunta, edital, cache)
+    r = pelo_texto(sqlite3.connect(RAIZ / f"dados/{'publico' if ia.online() else 'indice'}_{conjunto}.sqlite"), conjunto, pergunta, edital, cache)
     avisos = [f"O programa não leu {l['arquivo']}, p. {l['pagina']}, que é uma imagem e pode mudar a resposta."
               for l in portal.execute("SELECT * FROM nao_lidas WHERE id = ?", (edital,))]
     linhas = [("NÃO CONFIRMADO: " if r.get("problema") else "") + r.get("curta", "")]

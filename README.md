@@ -5,7 +5,9 @@ Quando não acha a informação, ele diz que não encontrou.
 
 ![Tela do programa: escolha do edital, resumo e perguntas por assunto](docs/tela.jpg)
 
-> **Esta versão roda no seu computador, sem internet e sem custo por uso.** A IA é o modelo [Qwen3 4B](https://ollama.com/library/qwen3),
+> Esta branch também funciona online, com a IA gratuita da Cloudflare: veja [PUBLICAR](PUBLICAR.md).
+>
+> **Sem as chaves da Cloudflare, ela roda no seu computador, sem internet e sem custo por uso.** A IA é o modelo [Qwen3 4B](https://ollama.com/library/qwen3),
 > executado pelo [Ollama](https://ollama.com). A internet só é usada para baixar os editais e os modelos.
 
 ## O problema

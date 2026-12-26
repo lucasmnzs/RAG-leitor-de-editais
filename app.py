@@ -11,10 +11,12 @@ import streamlit as st
 RAIZ = Path(__file__).parent
 os.chdir(RAIZ)  # os módulos leem dados/ a partir daqui
 sys.path.append(str(RAIZ / "resposta"))
-from perguntar import NOMES, abrir, responder
+from perguntar import NOMES, abrir, ia, responder
 from tabela import avisos, valor_do_portal
 
 ASSUNTOS = json.loads(Path("resposta/assuntos.json").read_text(encoding="utf-8"))
+PRONTAS = Path("resposta/prontas.json")
+PRONTAS = json.loads(PRONTAS.read_text(encoding="utf-8")) if PRONTAS.exists() else {}
 OBJETOS = {l["id"]: l["objeto"] for l in csv.DictReader(open("dados/editais.csv", encoding="utf-8"))}
 COMPARAR = ["Qual dos editais tem o maior valor estimado?", "Quais editais têm orçamento sigiloso?", "Quais editais são do Nordeste?",
             "Qual edital é o último a fechar o recebimento de propostas?", "Quanto somam os valores estimados dos editais?"]
@@ -29,9 +31,10 @@ def mostrar(pergunta, edital=None):
     st.subheader(pergunta)
     try:
         with st.spinner("Lendo o edital. Na primeira vez, leva perto de meio minuto."):
-            r = responder("ajuste", pergunta, sqlite3.connect("dados/cache.sqlite"), edital)
-    except OSError:
-        st.error("Não consegui falar com o Ollama. Abra o programa Ollama e tente de novo.")
+            r = PRONTAS.get(f"{edital}|{pergunta}") or responder("ajuste", pergunta, sqlite3.connect("dados/cache.sqlite"), edital)
+    except (OSError, KeyError, TypeError):  # sem conexão, limite do dia ou resposta em outro formato
+        st.error("A IA gratuita não respondeu. O limite de uso de hoje pode ter acabado. As perguntas prontas continuam funcionando."
+                 if ia.online() else "Não consegui falar com o Ollama. Abra o programa Ollama e tente de novo.")
         return
     if r.get("afirmacoes"):
         with st.container(border=True):
@@ -57,7 +60,7 @@ def escolher(perguntas, chave):
     for p in perguntas:
         if st.button(p, key=f"{chave}-{p}", width="stretch"):
             st.session_state[chave] = p
-    if livre := st.chat_input("Ou escreva a sua pergunta", key=f"{chave}-livre"):
+    if livre := st.chat_input("Ou escreva a sua pergunta", max_chars=300, key=f"{chave}-livre"):
         st.session_state[chave] = livre
     return st.session_state.get(chave)
 
@@ -103,13 +106,14 @@ with um:
 with varios:
     comparar()
 with sobre:
-    st.markdown("""
+    onde = "na Cloudflare" if ia.online() else "no próprio computador"
+    st.markdown(f"""
 1. **Regras simples** decidem o caminho. Valor, data e cidade vêm de uma tabela. O resto vem do texto do edital.
 2. **A busca** acha os 8 trechos mais parecidos com a pergunta.
-3. **Uma IA gratuita**, que roda no próprio computador, escreve a resposta e aponta o trecho usado.
+3. **Uma IA gratuita**, que roda {onde}, escreve a resposta e aponta o trecho usado.
 4. **O programa confere** se os números da resposta estão no trecho. Se não estiverem, ele avisa.
 
-**O que já foi medido**
+**O que já foi medido**, com a versão que roda no computador
 
 | Parte | Resultado |
 |---|---|

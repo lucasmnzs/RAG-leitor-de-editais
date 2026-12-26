@@ -1,12 +1,15 @@
 # Anotações locais e segredos
 .local/
 .env
+.streamlit/secrets.toml
 
 # Editais baixados: trazem nomes de pessoas. No repositório vai só o link oficial.
 dados/pdf/
 dados/texto/
 *.pdf
 *.sqlite
+# exceção: o índice sem nomes de pessoas, feito por busca/publicar.py
+!dados/publico_ajuste.sqlite
 
 # Python
 .venv/
