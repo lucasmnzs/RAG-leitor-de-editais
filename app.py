@@ -116,7 +116,7 @@ with sobre:
 | Escolher o caminho certo | 56 de 60 perguntas inéditas |
 | Achar todos os trechos necessários | 29 de 40 perguntas de ajuste |
 | Resposta certa e completa, primeira versão | 24 de 49 perguntas de ajuste |
-| Resposta certa e completa, versão atual | não medido ainda |
+| Resposta certa e completa, versão atual | 28 de 49 perguntas de ajuste |
 
 O programa apoia a leitura. Ele não dá parecer jurídico.
 """)

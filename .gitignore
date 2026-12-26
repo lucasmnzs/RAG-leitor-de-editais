@@ -5,6 +5,9 @@
 # Editais baixados: trazem nomes de pessoas. No repositório vai só o link oficial.
 dados/pdf/
 dados/texto/
+
+# Respostas brutas: podem copiar nomes. A versão limpa tem o número da medida no nome
+resposta/respostas-ajuste.json
 *.pdf
 *.sqlite
 
