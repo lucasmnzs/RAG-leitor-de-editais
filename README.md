@@ -226,4 +226,4 @@ O desenho completo está no [detalhamento](detalhamento.md), e os tropeços est�
 
 ---
 
-Feito por [lucasmnzs](https://github.com/lucasmnzs) com apoio do Claude Code.
+Feito por [lucasmnzs](https://github.com/lucasmnzs).
