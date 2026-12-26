@@ -1,0 +1,57 @@
+[
+ {
+  "pergunta": "Qual é o valor máximo admitido?",
+  "esperado": "R$ 8.063.700,03, página 1",
+  "resposta": "{\n  \"encontrado\": true,\n  \"resposta\": \"R$ 8.063.700,03\",\n  \"paginas\": [\n    1\n  ]\n}",
+  "segundos": 24.5,
+  "tokens_entrada": 3298,
+  "tokens_saida": 46,
+  "leitura_tok_s": 153,
+  "escrita_tok_s": 15.4,
+  "fim": "stop"
+ },
+ {
+  "pergunta": "Posso participar junto com outra empresa, em consórcio?",
+  "esperado": "Não, página 40",
+  "resposta": "{\n  \"encontrado\": true,\n  \"resposta\": \"Não. A vedação à participação de empresas reunidas em consórcio nesta contratação é tecnicamente justificável em razão das características do objeto e das condições do mercado fornecedor. O escopo da contratação compreende fornecimento, instalação, comissionamento e colocação em operação de sistemas de alimentação ininterrupta de energia (no-breaks), que é usualmente ofertado e executado de forma integrada por uma única empresa no mercado especializado, sem necessidade de associação em consórcio.\",\n  \"paginas\": [\n    40\n  ]\n}",
+  "segundos": 29.7,
+  "tokens_entrada": 3273,
+  "tokens_saida": 149,
+  "leitura_tok_s": 156,
+  "escrita_tok_s": 17.5,
+  "fim": "stop"
+ },
+ {
+  "pergunta": "Qual é o percentual da garantia de execução do contrato?",
+  "esperado": "5%, página 10",
+  "resposta": "{\n  \"encontrado\": true,\n  \"resposta\": \"5% (cinco por cento) do valor total do contrato\",\n  \"paginas\": [\n    10\n  ]\n}",
+  "segundos": 29.1,
+  "tokens_entrada": 3859,
+  "tokens_saida": 46,
+  "leitura_tok_s": 149,
+  "escrita_tok_s": 16.1,
+  "fim": "stop"
+ },
+ {
+  "pergunta": "Qual é a multa?",
+  "esperado": "5%, 15%, 30% (p. 12) e fórmula (p. 48)",
+  "resposta": "{\n  \"encontrado\": true,\n  \"resposta\": \"A multa varia conforme a infração cometida: 5% para infrações nas alíneas 'a' e 'b' (art. 13.1), 15% para infrações nas alíneas 'c', 'd' e 'e' e 30% para a infração na alínea 'f' (art. 13.1).\",\n  \"paginas\": [\n    12\n  ]\n}",
+  "segundos": 26.1,
+  "tokens_entrada": 3104,
+  "tokens_saida": 116,
+  "leitura_tok_s": 161,
+  "escrita_tok_s": 17.7,
+  "fim": "stop"
+ },
+ {
+  "pergunta": "Qual empresa venceu a licitação?",
+  "esperado": "Não encontrei",
+  "resposta": "{\n  \"encontrado\": false,\n  \"resposta\": \"Não encontrei no edital.\",\n  \"paginas\": [\n    1,\n    10,\n    13\n  ]\n}",
+  "segundos": 21.4,
+  "tokens_entrada": 2956,
+  "tokens_saida": 48,
+  "leitura_tok_s": 160,
+  "escrita_tok_s": 17.3,
+  "fim": "stop"
+ }
+]

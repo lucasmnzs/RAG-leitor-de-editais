@@ -1,0 +1,20 @@
+{
+ "Posso participar?": {
+  "explica": "Quem pode disputar e se dá para ir junto com outra empresa.",
+  "perguntas": ["Empresas reunidas em consórcio podem participar?", "Há tratamento favorecido para microempresa e empresa de pequeno porte?", "Quem está impedido de participar da licitação?"]},
+ "O que preciso provar": {
+  "explica": "Os documentos que mostram que a empresa dá conta do serviço.",
+  "perguntas": ["Quais atestados de capacidade técnica são exigidos?", "O que é exigido na habilitação econômico-financeira?", "É exigida amostra ou prova de conceito?"]},
+ "Proposta e disputa": {
+  "explica": "Os prazos e as regras antes de alguém vencer.",
+  "perguntas": ["Qual é o prazo de validade da proposta?", "Qual é o intervalo mínimo entre os lances?", "Qual é o prazo para pedir esclarecimentos ou impugnar o edital?"]},
+ "Dinheiro": {
+  "explica": "Quando se recebe, como o preço é corrigido e o que fica preso como garantia.",
+  "perguntas": ["Qual é o prazo de pagamento?", "Qual índice é usado no reajuste do contrato?", "É exigida garantia de execução do contrato? De quanto?"]},
+ "Contrato e serviço": {
+  "explica": "Quanto dura e como o trabalho deve ser feito.",
+  "perguntas": ["Qual é o prazo de vigência do contrato?", "É permitida a subcontratação?", "Quais são os níveis mínimos de serviço exigidos?"]},
+ "Riscos": {
+  "explica": "O que acontece se algo der errado.",
+  "perguntas": ["Quais são as multas?", "Em que casos o contrato pode ser rescindido ou extinto?", "Quais são as obrigações sobre proteção de dados pessoais?"]}
+}

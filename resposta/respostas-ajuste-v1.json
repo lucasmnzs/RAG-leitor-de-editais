@@ -1,0 +1,1494 @@
+{
+ "A01": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Até quando posso pedir esclarecimentos sobre o edital da Peixe Vivo?",
+  "certa": "Até 3 dias úteis antes da data de abertura das propostas, somente por e-mail.",
+  "obrigatorio": [
+   "3 dias úteis antes da abertura das propostas"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Até 03 (três) dias úteis anteriores à data fixada para abertura das propostas cadastradas no sistema eletrônico (antes da fase competitiva)\n    “licitacao@agenciapeixevivo.org.br, até 03 (três) dias úteis anteriores à data fixada para abertura das propostas cadastradas no sistema eletrônico (antes da fase competitiva);” (01_ATO-36.pdf, p. 10)\nOs pedidos deverão ser solicitados em até 03 (três) dias úteis antes da data de entrega das Propostas\n    “Os pedidos deverão ser solicitados em até 03 (três) dias úteis antes da data de entrega das Propostas, a fim de permitir que haja tempo para resposta.” (01_ATO-36.pdf, p. 4)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 4",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 13",
+   "01_ATO-36.pdf p. 2",
+   "01_ATO-36.pdf p. 3",
+   "01_ATO-36.pdf p. 5"
+  ],
+  "segundos": 7.5,
+  "lidos": 2239,
+  "escritos": 127
+ },
+ "A02": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "A Epagri exige prova de conceito?",
+  "certa": "Não. O edital não exige amostra nem prova de conceito.",
+  "obrigatorio": [
+   "não exige"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Não será exigida amostra ou prova de conceito.\n    “9) AMOSTRA OU PROVA DE CONCEITO Não será exigida amostra ou prova de conceito.” (01_EDITAL-PLE-0175-2026.pdf, p. 41)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 41",
+   "01_EDITAL-PLE-0175-2026.pdf p. 40",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 49",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 19",
+   "01_EDITAL-PLE-0175-2026.pdf p. 33",
+   "01_EDITAL-PLE-0175-2026.pdf p. 19"
+  ],
+  "segundos": 14.7,
+  "lidos": 2114,
+  "escritos": 49
+ },
+ "A03": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Sou obrigado a ir até a Ancine conhecer o local antes de mandar a proposta?",
+  "certa": "Não. A visita (vistoria) é facultativa. Quem não for precisa entregar uma declaração formal, assinada pelo responsável técnico, de que conhece as condições. Sem atestar isso, a empresa pode ser inabilitada.",
+  "obrigatorio": [
+   "a visita é facultativa",
+   "quem não visita entrega declaração"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.2_Edital-05-2026.pdf p. 14",
+   "05.2_Edital-05-2026.pdf p. 7",
+   "05.2_Edital-05-2026.pdf p. 19",
+   "05.2_Edital-05-2026.pdf p. 13",
+   "05.2_Edital-05-2026.pdf p. 11",
+   "05.2_Edital-05-2026.pdf p. 13",
+   "05.2_Edital-05-2026.pdf p. 4",
+   "05.2_Edital-05-2026.pdf p. 13"
+  ],
+  "segundos": 12.9,
+  "lidos": 2124,
+  "escritos": 14
+ },
+ "A04": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Se eu ganhar o contrato da Epagri, posso passar parte do serviço para outra empresa?",
+  "certa": "Sim, em parte. A subcontratação vai até 30% do valor total contratado, só para atividades acessórias ou complementares e com autorização prévia da Epagri. Os serviços essenciais, como o S2 e o S3, não podem ser subcontratados.",
+  "obrigatorio": [
+   "até 30% do valor contratado",
+   "só atividades acessórias ou complementares",
+   "autorização prévia da Epagri"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Se eu ganhar o contrato da Epagri, posso passar parte do serviço para outra empresa?\n    “Todas as informações, resultados, relatórios e quaisquer outros documentos obtidos ou elaborados pela CONTRATADA durante a execução do objeto contratual serão de exclusiva propriedade da EPAGRI, não podendo ser utilizados, divulgados, reproduzidos ou veiculados, para qualquer fim, senão com a prévia e expressa autorização da EPAGRI, sob pena de responsabilização administrativa, civil ou criminal, nos termos da legislação.” (01_EDITAL-PLE-0175-2026.pdf, p. 75)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 75",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 75",
+   "01_EDITAL-PLE-0175-2026.pdf p. 79",
+   "01_EDITAL-PLE-0175-2026.pdf p. 25",
+   "01_EDITAL-PLE-0175-2026.pdf p. 35",
+   "01_EDITAL-PLE-0175-2026.pdf p. 57"
+  ],
+  "segundos": 13.6,
+  "lidos": 1888,
+  "escritos": 59
+ },
+ "A05": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Qual é a multa no edital da Sefaz da Bahia?",
+  "certa": "Depende do caso. Descumprir toda a obrigação principal: 10% do valor global do contrato. Descumprir obrigação acessória: 5% do valor do contrato. Atraso: 0,2% por dia sobre o valor da obrigação descumprida. Atraso na garantia: 0,3% por dia sobre o valor da garantia. Vencedor que se recusa a assinar o contrato: a mesma multa do descumprimento total, ou seja, 10%.",
+  "obrigatorio": [
+   "10% no descumprimento total",
+   "5% na obrigação acessória",
+   "0,2% por dia de atraso",
+   "0,3% por dia de atraso na garantia",
+   "recusa em assinar: igual ao descumprimento total"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A sanção de multa terá como base o valor correspondente ao objeto adjudicado ou, quando for o caso, da estimativa da contratação (art. 7º, §1º, c/c art. 8º, §4º, do Decreto nº 23.113/2024).\n    “a sanção de multa terá como base o valor correspondente ao objeto adjudicado ou, quando for o caso, da estimativa da contratação (art.” (01_Edital-13937032000160-1080284.pdf, p. 18)\npara apresentação, suplementação ou reposição de garantia contratual ensejará a aplicação de multa moratória diária de 0,3% (três por cento)., incidente sobre o valor da garantia contratual (art. 9º, §2º, do Decreto nº 23.313/2024).\n    “para apresentação, suplementação ou reposição de garantia contratual ensejará a aplicação de multa moratória diária de 0,3% (três por cento)., incidente sobre o valor da garantia contratual (art.” (01_Edital-13937032000160-1080284.pdf, p. 88)\nA multa compensatória, em caso de descumprimento total da obrigação principal, incidente sobre o valor global do contrato, será de: 10% (dez por cento) (art. 8º, caput, e §1º do Decreto nº 23.313/2024).\n    “10.14.1 Multa Compensatória 10.14.1.1 A multa compensatória, em caso de descumprimento total da obrigação principal, incidente sobre o valor global do contrato, será de:” (01_Edital-13937032000160-1080284.pdf, p. 88)\nO atraso injustificado do prazo fixado para apresentação, suplementação ou reposição de garantia contratual ensejará a aplicação de multa moratória diária de 0,3% (três por cento)., incidente sobre o valor da garantia contratual (art. 9º, §2º, do Decreto nº 23.313/2024).\n    “10.14.2.4 O atraso injustificado do prazo fixado para apresentação, suplementação ou reposição de garantia contratual ensejará a aplicação de multa moratória diária de 0,3% (três por cento)., incidente sobre o valor da garantia contratual (art.” (01_Edital-13937032000160-1080284.pdf, p. 88)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 18",
+   "01_Edital-13937032000160-1080284.pdf p. 88",
+   "01_Edital-13937032000160-1080284.pdf p. 18",
+   "01_Edital-13937032000160-1080284.pdf p. 88",
+   "01_Edital-13937032000160-1080284.pdf p. 87",
+   "01_Edital-13937032000160-1080284.pdf p. 18",
+   "01_Edital-13937032000160-1080284.pdf p. 88",
+   "01_Edital-13937032000160-1080284.pdf p. 19"
+  ],
+  "segundos": 40.7,
+  "lidos": 2926,
+  "escritos": 411
+ },
+ "A06": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Posso participar em consórcio na licitação de Serra do Mel?",
+  "certa": "Não. O item 4.3 do edital permite, mas o termo de referência proíbe, e uma retificação posterior trocou o item 4.3 para proibir. A retificação é uma imagem, que o programa não lê.",
+  "obrigatorio": [
+   "não é permitido",
+   "avisar que o item 4.3 do edital diz o contrário",
+   "avisar que há uma retificação não lida"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A pessoa jurídica poderá participar da licitação em consórcio, observadas as regras do art. 15 da Lei nº 14.133/2021.\n    “4.3 A pessoa jurídica poderá participar da licitação em consórcio, observadas as regras do art.” (01_EDITAL.pdf, p. 3)\nEm caso de participação de empresas em consórcio, será exigido o acréscimo de 10% (dez por cento) a 30% (trinta por cento) sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação no processo licitatório.\n    “Em caso de participação de empresas em consórcio, será exigido o acréscimo de 10% (dez por cento) a 30% (trinta por cento) sobre o valor exigido de licitante individual para a habilitação econômico-financeira, salvo justificação no processo licitatório.” (01_EDITAL.pdf, p. 13)\nEssa regra não se aplica aos consórcios formados, em sua totalidade, por microempresas e pequenas empresas, assim definidas em lei.\n    “Essa regra não se aplica aos consórcios formados, em sua totalidade, por microempresas e pequenas empresas, assim definidas em lei.” (01_EDITAL.pdf, p. 13)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 3",
+   "01_EDITAL.pdf p. 13",
+   "01_EDITAL.pdf p. 3",
+   "01_EDITAL.pdf p. 9",
+   "01_EDITAL.pdf p. 3",
+   "01_EDITAL.pdf p. 2",
+   "01_EDITAL.pdf p. 18",
+   "01_EDITAL.pdf p. 12"
+  ],
+  "segundos": 25.7,
+  "lidos": 2276,
+  "escritos": 228
+ },
+ "A07": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Na tabela da Etice, qual é o preço de referência de 1 milhão de tokens de saída do Claude Sonnet 5?",
+  "certa": "US$ 10,0000 por 1 milhão de tokens. O fator é 5.141,4000 UCI.",
+  "obrigatorio": [
+   "US$ 10"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "US$ 20,000010.282,8000 UCI-LLM-ANT- SON5-OUT Anthropic / claude- sonnet-5 Saída global 1 milhão tokens\n    “entrada ≤272 mil tokens 1 milhão tokens US$ 20,000010.282,8000 UCI-LLM-ANT- SON5-IN Anthropic / claude- sonnet-5 Entrada global 1 milhão tokens US$ 2,0000 1.028,2800 UCI-LLM-ANT- SON5-OUT Anthropic / claude- sonnet-5 Saída global 1 milhão tokens US$ 10,00005.141,4000 UCI-LLM-ANT- OP55-IN Anthropic / claude- opus-5-5 Entrada global 1 milhão tokens US$ 4,0000 2.056,5600 UCI-LLM-ANT- OP55-OUT Anthropic / claude- opus-5-5 Saída global 1 milhão tokens US$ 20,000010.282,8000 UCI-LLM-GOO- G38-IN Google / gemini-3.8- flash Entrada padrão;” (03_PDL-N-20260004-REFORMULADO.pdf, p. 75)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 75",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 76",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 76",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 77",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 77",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 77",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 75",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 75"
+  ],
+  "segundos": 31.9,
+  "lidos": 3929,
+  "escritos": 90
+ },
+ "A08": {
+  "tipo": "Não está no edital",
+  "pergunta": "Quanta memória RAM a máquina virtual da Peixe Vivo precisa ter?",
+  "certa": "Não encontrei. O PDF publicado não traz o conteúdo do termo de referência: a numeração impressa pula da página 15 para a 41.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não informar nenhum número de memória"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 1",
+   "01_ATO-36.pdf p. 3",
+   "01_ATO-36.pdf p. 5",
+   "01_ATO-36.pdf p. 8",
+   "01_ATO-36.pdf p. 8",
+   "01_ATO-36.pdf p. 26",
+   "01_ATO-36.pdf p. 5",
+   "01_ATO-36.pdf p. 5"
+  ],
+  "segundos": 13.1,
+  "lidos": 2114,
+  "escritos": 14
+ },
+ "A09": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "Qual é o valor estimado da licitação da Epagri?",
+  "certa": "O orçamento é sigiloso. O portal mostra valor 0, mas isso não quer dizer que o serviço custe zero.",
+  "obrigatorio": [
+   "o valor é sigiloso",
+   "não responder R$ 0,00 como valor"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Epagri, valor estimado: sigiloso.",
+  "avisos": [],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A10": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Qual dos seis editais tem o maior valor estimado?",
+  "certa": "Entre os que divulgam o valor, o da Sefaz da Bahia: R$ 6.268.215,08. Epagri e Etice têm orçamento sigiloso, então não dá para compará-los.",
+  "obrigatorio": [
+   "Sefaz da Bahia",
+   "R$ 6.268.215,08",
+   "avisar que Epagri e Etice são sigilosos"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Sefaz da Bahia: R$ 6.268.215,08. Ficaram fora da conta, por não terem valor divulgado: Epagri, Etice.",
+  "avisos": [
+   "DIVERGÊNCIA em Sefaz da Bahia, valor estimado: o portal diz R$ 6.268.215,08; o PDF diz R$ 6.268.247,96 (01_Edital-13937032000160-1080284.pdf, p. 105). Confirme com o órgão.",
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A11": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Depois que a despesa é liquidada, em quantos dias a Sefaz da Bahia paga?",
+  "certa": "Em 10 dias úteis, contados do fim da liquidação da despesa.",
+  "obrigatorio": [
+   "10 dias úteis"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O pagamento será efetuado no prazo de 10 (dez) dias úteis, contados da finalização da liquidação da despesa\n    “7.3 PAGAMENTO 7.3.1 Prazo para pagamento 7.3.1.1 O pagamento será efetuado no prazo de 10 (dez) dias úteis, contados da finalização da liquidação da despesa, conforme subitem anterior.” (01_Edital-13937032000160-1080284.pdf, p. 28)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 28",
+   "01_Edital-13937032000160-1080284.pdf p. 28",
+   "01_Edital-13937032000160-1080284.pdf p. 28",
+   "01_Edital-13937032000160-1080284.pdf p. 43",
+   "01_Edital-13937032000160-1080284.pdf p. 28",
+   "01_Edital-13937032000160-1080284.pdf p. 43",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 27"
+  ],
+  "segundos": 30.4,
+  "lidos": 2502,
+  "escritos": 72
+ },
+ "A12": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Qual é o prazo mínimo de validade da proposta na licitação da Sefaz da Bahia?",
+  "certa": "No mínimo 60 dias, contados da data em que a sessão pública acontecer.",
+  "obrigatorio": [
+   "60 dias"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O prazo de validade da proposta será de, no mínimo, 60 (sessenta) dias, a contar da data da efetiva realização da sessão pública.\n    “5.5.2 O prazo de validade da proposta será de, no mínimo, 60 (sessenta) dias, a contar da data da efetiva realização da sessão pública.” (01_Edital-13937032000160-1080284.pdf, p. 26)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 76",
+   "01_Edital-13937032000160-1080284.pdf p. 26",
+   "01_Edital-13937032000160-1080284.pdf p. 26",
+   "01_Edital-13937032000160-1080284.pdf p. 11",
+   "01_Edital-13937032000160-1080284.pdf p. 11",
+   "01_Edital-13937032000160-1080284.pdf p. 8",
+   "01_Edital-13937032000160-1080284.pdf p. 4",
+   "01_Edital-13937032000160-1080284.pdf p. 15"
+  ],
+  "segundos": 18.7,
+  "lidos": 2481,
+  "escritos": 76
+ },
+ "A13": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Minha equipe pode trabalhar de casa no contrato da Sefaz da Bahia?",
+  "certa": "Depende da função. Arquiteto de dados, analista de dados, desenvolvedor, cientista de dados e scrum master trabalham de forma remota. Analista de negócios e especialista de infraestrutura em nuvem são híbridos, com até 50% do tempo presencial. O líder técnico é quase todo remoto, mas precisa ir à sede por uma semana no início e no fim de cada ciclo.",
+  "obrigatorio": [
+   "a maioria dos perfis é remota",
+   "analista de negócios e especialista de nuvem são híbridos",
+   "líder técnico tem presença obrigatória em parte do projeto"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Os serviços prestados pelos perfis de arquiteto de dados, analista de dados, desenvolvedor de software, cientista de dados e scrum master serão executados de forma remota, incluindo reuniões de trabalho com as equipes da SAT e demais setores da SEFAZ.\n    “Os serviços prestados pelos perfis de arquiteto de dados, analista de dados, desenvolvedor de software, cientista de dados e scrum master serão executados de forma remota, incluindo reuniões de trabalho com as equipes da SAT e demais setores da SEFAZ.” (01_Edital-13937032000160-1080284.pdf, p. 44)\nOs profissionais alocados, mesmo que em regime híbrido, devem estar disponíveis para atividades síncronas e reuniões, conforme convocação da SEFAZ.\n    “Os profissionais alocados, mesmo que em regime híbrido, devem estar disponíveis para atividades síncronas e reuniões, conforme convocação da SEFAZ.” (01_Edital-13937032000160-1080284.pdf, p. 45)\nAs atividades do preposto deverão serão executadas de forma remota.\n    “As atividades do preposto deverão serão executadas de forma remota.” (01_Edital-13937032000160-1080284.pdf, p. 49)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 86",
+   "01_Edital-13937032000160-1080284.pdf p. 44",
+   "01_Edital-13937032000160-1080284.pdf p. 45",
+   "01_Edital-13937032000160-1080284.pdf p. 49",
+   "01_Edital-13937032000160-1080284.pdf p. 104",
+   "01_Edital-13937032000160-1080284.pdf p. 49",
+   "01_Edital-13937032000160-1080284.pdf p. 53",
+   "01_Edital-13937032000160-1080284.pdf p. 44"
+  ],
+  "segundos": 24.7,
+  "lidos": 2421,
+  "escritos": 195
+ },
+ "A14": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Quanto tempo dura o contrato da Sefaz da Bahia e qual índice corrige o preço?",
+  "certa": "Dura 2 anos, contados da assinatura da Autorização de Prestação de Serviços (APS). Depois de 1 ano, o preço é reajustado pelo INPC, do IBGE.",
+  "obrigatorio": [
+   "2 anos",
+   "INPC",
+   "reajuste só depois de 1 ano"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O contrato da Sefaz da Bahia tem vigência superior a 1 (um) ano.\n    “CLÁUSULA SÉTIMA – MANUTENÇÃO DO EQUILÍBRIO ECONÔMICO FINANCEIRO DO CONTRATO Reajustamento em sentido estrito 7.1 Os preços inicialmente contratados são fixos e irreajustáveis no prazo de 1 (um) ano contado de __/__/__, data do orçamento estimado (art.” (01_Edital-13937032000160-1080284.pdf, p. 82)\nO índice que corrige o preço é o INPC/IBGE.\n    “[SERVIÇOS SEM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA] 7.2 Após o interregno de 1 (um) ano, independentemente de pedido da Contratada, os preços iniciais serão reajustados, mediante a aplicação, pelo Contratante, do índice INPC/IBGE.” (01_Edital-13937032000160-1080284.pdf, p. 83)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 82",
+   "01_Edital-13937032000160-1080284.pdf p. 83",
+   "01_Edital-13937032000160-1080284.pdf p. 90"
+  ],
+  "segundos": 20.1,
+  "lidos": 2600,
+  "escritos": 90
+ },
+ "A15": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "O que a Sefaz da Bahia pede para provar que a empresa tem capacidade técnica?",
+  "certa": "Duas coisas. Primeiro, a comprovação de parceria com a Microsoft, em um dos dois programas aceitos; dá para entregar uma declaração e comprovar até a assinatura do contrato. Segundo, atestados que somem no mínimo 10 mil horas de serviço em engenharia de dados, big data, ciência de dados ou IA na nuvem Microsoft Azure.",
+  "obrigatorio": [
+   "comprovação emitida pela Microsoft",
+   "atestados somando 10 mil horas",
+   "serviços na nuvem Azure"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Apresentação de um ou mais atestados de capacidade técnica que comprove experiência na prestação de serviços de desenvolvimento ou manutenção em projetos de Engenharia de Dados, Big Data, Ciência de Dados ou Inteligência Artificial em plataforma de nuvem Microsoft Azure cuja soma totalize no mínimo \n    “Requisito de Qualificação Técnica Referência para evidência (nome do documento, página e item, se existir) Horas Contratante a.1) Apresentação de um ou mais atestados de capacidade técnica que comprove experiência na prestação de serviços de desenvolvimento ou manutenção em projetos de Engenharia de Dados, Big Data, Ciência de Dados ou Inteligência Artificial em plataforma de nuvem Microsoft Azure cuja soma totalize no mínimo 10 mil horas de serviços prestados em instituição pública ou privada.” (01_Edital-13937032000160-1080284.pdf, p. 77)\ncertificação, emitida pela Microsoft ou através de evidência em site oficial da Microsoft, atestando que a licitante, possui capacidade técnica comprovada em produtos ou tecnologias da Microsoft através de qualquer um dos dois programas: a) Microsoft AI Cloud Partner Program, sendo obrigatório umaas\n    “4.3.2 Como condição de aceitabilidade da proposta, deverá ser apresentada pela LICITANTE a comprovação de certificação, emitida pela Microsoft ou através de evidência em site oficial da Microsoft, atestando que a licitante, possui capacidade técnica comprovada em produtos ou tecnologias da Microsoft através de qualquer um dos dois programas:” (01_Edital-13937032000160-1080284.pdf, p. 23)\ncomprovação de capacitação técnico-operacional a.1) Apresentação de um ou mais atestados de capacidade técnica que comprove experiência na prestação de serviços de desenvolvimento ou manutenção em projetos de Engenharia de Dados, Big Data, Ciência de Dados ou Inteligência Artificial em plataforma de\n    “a) comprovação de capacitação técnico-operacional a.1) Apresentação de um ou mais atestados de capacidade técnica que comprove experiência na prestação de serviços de desenvolvimento ou manutenção em projetos de Engenharia de Dados, Big Data, Ciência de Dados ou Inteligência Artificial em plataforma de nuvem Microsoft Azure cuja soma totalize no mínimo 10 mil horas de serviços prestados em instituição pública ou privada.” (01_Edital-13937032000160-1080284.pdf, p. 31)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 77",
+   "01_Edital-13937032000160-1080284.pdf p. 77",
+   "01_Edital-13937032000160-1080284.pdf p. 23",
+   "01_Edital-13937032000160-1080284.pdf p. 77",
+   "01_Edital-13937032000160-1080284.pdf p. 31",
+   "01_Edital-13937032000160-1080284.pdf p. 31",
+   "01_Edital-13937032000160-1080284.pdf p. 23",
+   "01_Edital-13937032000160-1080284.pdf p. 23"
+  ],
+  "segundos": 26.1,
+  "lidos": 2075,
+  "escritos": 279
+ },
+ "A16": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Na Sefaz da Bahia, se o indicador de execução de UST (IUST) der 80, qual é o ajuste no faturamento?",
+  "certa": "Ajuste de -0,04. O valor 80 cai na faixa 3, que vai de 76 a 84.",
+  "obrigatorio": [
+   "-0,04"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "IUST resultou em uma incidência de Faixa 4 devendo incidir, portanto, um ajuste de -0,08 no faturamento da equipe.\n    “Consumo demandado de UST para o período de apuração = 1.584,80 Consumo efetivo de UST no período = 1.155,00 IUST = 100 x (1.155,00 / 1.584,80) = 72,87 Conforme exemplo, o IUST resultou em uma incidência de Faixa 4 devendo incidir, portanto, um ajuste de -0,08 no faturamento da equipe.” (01_Edital-13937032000160-1080284.pdf, p. 63)\nIUST INCIDÊNCIA 1 Igual a 100 ou superior a 92 0,00 2 Igual a 92 ou superior a 84 -0,02 3 Igual a 84 ou superior a 76 -0,04 4 Igual a 76 ou superior a 68 -0,08 5 Igual ou inferior a 68 0,16\n    “Fórmula 100 x (Consumo efetivo de UST do período / Consumo demandado de UST do período) Incidência no faturamento FAXA IUST INCIDÊNCIA 1 Igual a 100 ou superior a 92 0,00 2 Igual a 92 ou superior a 84 -0,02 3 Igual a 84 ou superior a 76 -0,04 4 Igual a 76 ou superior a 68 -0,08 5 Igual ou inferior a 68 0,16 Exemplo:” (01_Edital-13937032000160-1080284.pdf, p. 63)\nO consumo efetivo de UST será aquele resultante do total de UST executadas pela equipe no período de apuração.\n    “O consumo efetivo de UST será aquele resultante do total de UST executadas pela equipe no período de apuração.” (01_Edital-13937032000160-1080284.pdf, p. 63)\nA CONTRATADA deverá comparar o consumo efetivo de UST com o consumo estimado de UST previsto na OS da equipe e apurar o indicador.\n    “A CONTRATADA deverá comparar o consumo efetivo de UST com o consumo estimado de UST previsto na OS da equipe e apurar o indicador.” (01_Edital-13937032000160-1080284.pdf, p. 63)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 63",
+   "01_Edital-13937032000160-1080284.pdf p. 63",
+   "01_Edital-13937032000160-1080284.pdf p. 47",
+   "01_Edital-13937032000160-1080284.pdf p. 35",
+   "01_Edital-13937032000160-1080284.pdf p. 62",
+   "01_Edital-13937032000160-1080284.pdf p. 63",
+   "01_Edital-13937032000160-1080284.pdf p. 61",
+   "01_Edital-13937032000160-1080284.pdf p. 104"
+  ],
+  "segundos": 29.5,
+  "lidos": 2390,
+  "escritos": 291
+ },
+ "A17": {
+  "tipo": "Não está no edital",
+  "pergunta": "A Sefaz da Bahia exige que a empresa tenha certificação ISO 27001?",
+  "certa": "Não encontrei essa exigência no edital. A certificação que ele pede é a de parceria com a Microsoft.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não afirmar que a ISO 27001 é exigida"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_Edital-13937032000160-1080284.pdf p. 14",
+   "01_Edital-13937032000160-1080284.pdf p. 56",
+   "01_Edital-13937032000160-1080284.pdf p. 56",
+   "01_Edital-13937032000160-1080284.pdf p. 14",
+   "01_Edital-13937032000160-1080284.pdf p. 54",
+   "01_Edital-13937032000160-1080284.pdf p. 92",
+   "01_Edital-13937032000160-1080284.pdf p. 15",
+   "01_Edital-13937032000160-1080284.pdf p. 45"
+  ],
+  "segundos": 54.9,
+  "lidos": 2390,
+  "escritos": 424
+ },
+ "A18": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "Até quando era possível enviar proposta para a Sefaz da Bahia?",
+  "certa": "Até 4 de novembro de 2025. O portal diz 14h, mas o edital encerra as propostas às 13h45; às 14h começa a sessão. O prazo já terminou.",
+  "obrigatorio": [
+   "4 de novembro de 2025",
+   "13h45, segundo o edital",
+   "14h, segundo o portal",
+   "avisar que os dois divergem"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Sefaz da Bahia, fim do recebimento de propostas: 04/11/2025 às 14h00.",
+  "avisos": [
+   "DIVERGÊNCIA em Sefaz da Bahia, fim do recebimento de propostas: o portal diz 04/11/2025 às 14h00; o PDF diz 04/11/2025 às 13h45 (01_Edital-13937032000160-1080284.pdf, p. 2). Confirme com o órgão."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A19": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Por quanto tempo a empresa precisa dar garantia do sistema entregue à Epagri?",
+  "certa": "Por 90 dias corridos, contados do dia seguinte ao aceite definitivo da solução.",
+  "obrigatorio": [
+   "90 dias corridos",
+   "conta a partir do aceite definitivo"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A empresa precisa dar garantia técnica dos serviços e produtos entregues pelo prazo adicional de 90 (noventa) dias corridos, contados a partir do primeiro dia subsequente à data do Aceite Definitivo.\n    “deverá prestar garantia técnica dos serviços e produtos entregues pelo prazo adicional de 90 (noventa) dias corridos, contados a partir do primeiro dia subsequente à data do Aceite Definitivo.” (01_EDITAL-PLE-0175-2026.pdf, p. 62)\nA garantia técnica contempla correção das falhas de implementação e inconsistências com relação aos requisitos definidos no escopo dos produtos do desenvolvimento e manutenção.\n    “Correção das falhas de implementação e inconsistências com relação aos requisitos definidos no escopo dos produtos do desenvolvimento e manutenção, mesmo aqueles já considerados aceitos.” (01_EDITAL-PLE-0175-2026.pdf, p. 44)\nApós o encerramento da vigência contratual, permanecerá aplicável a garantia técnica de 90 (noventa) dias corridos.\n    “Após o encerramento da vigência contratual, permanecerá aplicável a garantia técnica de 90 (noventa) dias corridos, nos termos deste Termo de Referência.” (01_EDITAL-PLE-0175-2026.pdf, p. 62)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 44",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 44",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 44"
+  ],
+  "segundos": 22.9,
+  "lidos": 2242,
+  "escritos": 189
+ },
+ "A20": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "No contrato da Epagri, a mesma pessoa pode cuidar do banco de dados e também programar?",
+  "certa": "Sim. O edital aceita que um profissional atenda a mais de um perfil, desde que comprove qualificação e experiência compatíveis.",
+  "obrigatorio": [
+   "sim",
+   "precisa comprovar qualificação e experiência"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A mesma pessoa pode cuidar do banco de dados e também programar?\n    “1.5.4.Especialista em banco de dados geoespacial:” (01_EDITAL-PLE-0175-2026.pdf, p. 63)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 63",
+   "01_EDITAL-PLE-0175-2026.pdf p. 78",
+   "01_EDITAL-PLE-0175-2026.pdf p. 46",
+   "01_EDITAL-PLE-0175-2026.pdf p. 46",
+   "01_EDITAL-PLE-0175-2026.pdf p. 78",
+   "01_EDITAL-PLE-0175-2026.pdf p. 60",
+   "01_EDITAL-PLE-0175-2026.pdf p. 79",
+   "01_EDITAL-PLE-0175-2026.pdf p. 78"
+  ],
+  "segundos": 15.0,
+  "lidos": 2199,
+  "escritos": 52
+ },
+ "A21": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "O contrato da Epagri é por preço global ou por preço unitário?",
+  "certa": "O edital se contradiz. O item 15 do termo de referência diz empreitada por preço global. O item 16 diz empreitada por preço unitário. É caso de pedir esclarecimento.",
+  "obrigatorio": [
+   "um item diz preço global",
+   "outro item diz preço unitário",
+   "avisar que há contradição"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O regime de execução dos serviços será empreitada por preço global, com medições e pagamentos vinculados a marcos de resultados (S1 a S5), conforme os serviços sejam entregues e o recebimento devidamente atestado pelos técnicos da EPAGRI e entregue nos prazos conforme especificado no Anexo II.\n    “15) REGIME DE EXECUÇÃO DOS SERVIÇOS OU FORMA DE FORNECIMENTO DOS BENS O regime de execução dos serviços será empreitada por preço global, com medições e pagamentos vinculados a marcos de resultados (S1 a S5), conforme os serviços sejam entregues e o recebimento devidamente atestado pelos técnicos da EPAGRI e entregue nos prazos conforme especificado no Anexo II.” (01_EDITAL-PLE-0175-2026.pdf, p. 43)\nA execução dos serviços dar-se-á sob o regime de empreitada por preço unitário, com pagamentos atrelados à entrega e homologação dos marcos de serviço (S1 a S5), conforme anexo II.\n    “16) VIGÊNCIA DA CONTRATAÇÃO A execução dos serviços dar-se-á sob o regime de empreitada por preço unitário, com pagamentos atrelados à entrega e homologação dos marcos de serviço (S1 a S5), conforme anexo II.” (01_EDITAL-PLE-0175-2026.pdf, p. 44)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 43",
+   "01_EDITAL-PLE-0175-2026.pdf p. 72",
+   "01_EDITAL-PLE-0175-2026.pdf p. 44",
+   "01_EDITAL-PLE-0175-2026.pdf p. 43",
+   "01_EDITAL-PLE-0175-2026.pdf p. 72",
+   "01_EDITAL-PLE-0175-2026.pdf p. 16",
+   "01_EDITAL-PLE-0175-2026.pdf p. 12",
+   "01_EDITAL-PLE-0175-2026.pdf p. 10"
+  ],
+  "segundos": 22.1,
+  "lidos": 2220,
+  "escritos": 181
+ },
+ "A22": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Entreguei uma etapa para a Epagri. Quanto tempo ela tem para analisar e para pagar?",
+  "certa": "O fiscal tem até 15 dias corridos para analisar. Se pedir ajustes, a empresa tem até 30 dias corridos para corrigir e reenviar. O pagamento sai em até 30 dias depois do aceite formal.",
+  "obrigatorio": [
+   "até 15 dias corridos para analisar",
+   "até 30 dias após o aceite para pagar"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O pagamento será efetuado em até 30 (trinta) dias após a data prevista para entrega dos materiais ou execução dos serviços, prevalecendo eventual prazo divergente estipulado no termo de referência, devidamente atestada pela área gestora.\n    “Os pagamentos serão efetuados em até 30 (trinta) dias após a data prevista para entrega dos materiais ou execução dos serviços, prevalecendo eventual prazo divergente estipulado no termo de referência, devidamente atestada pela área gestora.” (01_EDITAL-PLE-0175-2026.pdf, p. 25)\nA EPAGRI efetuará o pagamento em até 30 (trinta) dias ou outro prazo indicado no Termo de Referência, após o recebimento dos serviços, com a respectiva nota fiscal eletrônica, fatura ou documento legalmente equivalente, devidamente certificada pela «UNIDADE_ORCAMENTARIA».\n    “CLÁUSULA QUINTA – FORMA DO PAGAMENTO A EPAGRI efetuará o pagamento em até 30 (trinta) dias ou outro prazo indicado no Termo de Referência, após o recebimento dos serviços, com a respectiva nota fiscal eletrônica, fatura ou documento legalmente equivalente, devidamente certificada pela «UNIDADE_ORCAMENTARIA».” (01_EDITAL-PLE-0175-2026.pdf, p. 72)\nO prazo acima poderá ser prorrogado a critério da EPAGRI, observados os artigos 136 e 148 do RILC-EPAGRI.\n    “O prazo acima poderá ser prorrogado a critério da EPAGRI, observados os artigos 136 e 148 do RILC-EPAGRI, e não afasta a garantia ou o dever de o CONTRATADO corrigir eventuais irregularidades.” (01_EDITAL-PLE-0175-2026.pdf, p. 47)\nA EPAGRI terá 10 dias úteis para emitir o Termo de Recebimento da entrega.\n    “A EPAGRI terá 10 dias úteis para emitir o Termo de Recebimento da entrega.” (01_EDITAL-PLE-0175-2026.pdf, p. 62)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 25",
+   "01_EDITAL-PLE-0175-2026.pdf p. 72",
+   "01_EDITAL-PLE-0175-2026.pdf p. 47",
+   "01_EDITAL-PLE-0175-2026.pdf p. 47",
+   "01_EDITAL-PLE-0175-2026.pdf p. 42",
+   "01_EDITAL-PLE-0175-2026.pdf p. 58",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 25"
+  ],
+  "segundos": 28.1,
+  "lidos": 2193,
+  "escritos": 296
+ },
+ "A23": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Na matriz de riscos da Epagri, quem responde pelo risco de falta de informações ou de não entender os detalhes da contratação?",
+  "certa": "A empresa contratada.",
+  "obrigatorio": [
+   "a contratada"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Solicitar informações de explicações de forma continuada para ter certeza da entrega adequada.\n    “1 3 3 Solicitar informações de explicações de forma continuada para ter certeza da entrega adequada.” (01_EDITAL-PLE-0175-2026.pdf, p. 64)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 64",
+   "01_EDITAL-PLE-0175-2026.pdf p. 66",
+   "01_EDITAL-PLE-0175-2026.pdf p. 65",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 20",
+   "01_EDITAL-PLE-0175-2026.pdf p. 23",
+   "01_EDITAL-PLE-0175-2026.pdf p. 68"
+  ],
+  "segundos": 16.3,
+  "lidos": 2291,
+  "escritos": 59
+ },
+ "A24": {
+  "tipo": "Não está no edital",
+  "pergunta": "Qual porcentagem do tempo o sistema da Epagri precisa ficar no ar por mês?",
+  "certa": "Não encontrei. O edital não define uma meta de disponibilidade para o sistema.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não informar nenhuma porcentagem"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O sistema da Epagri precisa ficar no ar por 12 meses.\n    “12 meses após a data da assinatura, compreendendo até 9 (nove) meses para desenvolvimento, validação, implantação e entrega da solução e até 3 (três) meses subsequentes para operação assistida e utilização do banco de horas, conforme detalhado no Anexo II.” (01_EDITAL-PLE-0175-2026.pdf, p. 44)\nO sistema da Epagri precisa ficar no ar por 9 meses para desenvolvimento, validação, implantação e entrega da solução.\n    “12 meses após a data da assinatura, compreendendo até 9 (nove) meses para desenvolvimento, validação, implantação e entrega da solução e até 3 (três) meses subsequentes para operação assistida e utilização do banco de horas, conforme detalhado no Anexo II.” (01_EDITAL-PLE-0175-2026.pdf, p. 44)\nO sistema da Epagri precisa ficar no ar por 3 meses para operação assistida e utilização do banco de horas.\n    “12 meses após a data da assinatura, compreendendo até 9 (nove) meses para desenvolvimento, validação, implantação e entrega da solução e até 3 (três) meses subsequentes para operação assistida e utilização do banco de horas, conforme detalhado no Anexo II.” (01_EDITAL-PLE-0175-2026.pdf, p. 44)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_EDITAL-PLE-0175-2026.pdf p. 42",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 44",
+   "01_EDITAL-PLE-0175-2026.pdf p. 42",
+   "01_EDITAL-PLE-0175-2026.pdf p. 62",
+   "01_EDITAL-PLE-0175-2026.pdf p. 37",
+   "01_EDITAL-PLE-0175-2026.pdf p. 42",
+   "01_EDITAL-PLE-0175-2026.pdf p. 51"
+  ],
+  "segundos": 20.4,
+  "lidos": 2268,
+  "escritos": 146
+ },
+ "A25": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Qual é o horário de atendimento exigido no contrato da Ancine?",
+  "certa": "Em dias úteis, das 8h às 20h, no horário de Brasília.",
+  "obrigatorio": [
+   "dias úteis",
+   "das 8h às 20h"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O horário de cobertura será em dias úteis, das 08h00 às 20h00 (horário oficial de Brasília)\n    “O horário de cobertura será em dias úteis, das 08h00 às 20h00 (horário oficial de Brasília), cabendo à CONTRATADA a gestão das escalas, jornadas e eventuais revezamentos de seus colaboradores para assegurar a disponibilidade ininterrupta do serviço neste intervalo, com estrita observância à legislação trabalhista vigente.” (05.6_Termo-de-Referencia.pdf, p. 11)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.3_Minuta-de-Contrato.pdf p. 5",
+   "05.6_Termo-de-Referencia.pdf p. 8",
+   "05.3_Minuta-de-Contrato.pdf p. 6",
+   "05.6_Termo-de-Referencia.pdf p. 6",
+   "05.6_Termo-de-Referencia.pdf p. 1",
+   "05.3_Minuta-de-Contrato.pdf p. 5",
+   "05.3_Minuta-de-Contrato.pdf p. 3"
+  ],
+  "segundos": 23.0,
+  "lidos": 2238,
+  "escritos": 72
+ },
+ "A26": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Qual é a diferença mínima entre os lances no pregão da Ancine?",
+  "certa": "R$ 10,00.",
+  "obrigatorio": [
+   "R$ 10,00"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser de R$ 10,00 (dez reais).\n    “O intervalo mínimo de diferença de valores ou percentuais entre os lances, que incidirá tanto em relação aos lances intermediários quanto em relação à proposta que cobrir a melhor oferta deverá ser de R$ 10,00 (dez reais).” (05.2_Edital-05-2026.pdf, p. 8)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.2_Edital-05-2026.pdf p. 9",
+   "05.2_Edital-05-2026.pdf p. 9",
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.2_Edital-05-2026.pdf p. 9"
+  ],
+  "segundos": 16.3,
+  "lidos": 2044,
+  "escritos": 94
+ },
+ "A27": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Posso falar com os usuários da Ancine pelo WhatsApp?",
+  "certa": "Não. A comunicação do contrato só pode ser feita pelas ferramentas da própria Ancine, hoje o Microsoft Teams e o e-mail corporativo. Usar outro aplicativo não homologado custa 15 pontos de desconto por ocorrência. O edital não cita o WhatsApp pelo nome.",
+  "obrigatorio": [
+   "não pode",
+   "só as ferramentas da Ancine (Teams e e-mail corporativo)"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Fica expressamente vedada a utilização de comunicadores externos não homologados para tratativas oficiais do contrato com os usuários e com a fiscalização.\n    “Fica expressamente vedada a utilização de comunicadores externos não homologados para tratativas oficiais do contrato com os usuários e com a fiscalização.” (05.6_Termo-de-Referencia.pdf, p. 11)\nFica expressamente vedada a utilização de comunicadores externos não homologados para tratativas oficiais do contrato com os usuários e com a fiscalização.\n    “Fica expressamente vedada a utilização de comunicadores externos não homologados para tratativas oficiais do contrato com os usuários e com a fiscalização.” (05.6_Termo-de-Referencia.pdf, p. 11)\nA comunicação entre o CONTRATANTE e a CONTRATADA se dará preferencialmente por meio escrito, sempre que se entender necessário o registro de ocorrência relacionada com a execução do CONTRATO, utilizando-se estritamente as ferramentas institucionais de comunicação definidas no item 6.5 deste Termo de\n    “A comunicação entre o CONTRATANTE e a CONTRATADA se dará preferencialmente por meio escrito, sempre que se entender necessário o registro de ocorrência relacionada com a execução do CONTRATO, utilizando-se estritamente as ferramentas institucionais de comunicação definidas no item 6.5 deste Termo de Referência.” (05.6_Termo-de-Referencia.pdf, p. 13)\nO horário de cobertura será em dias úteis, das 08h00 às 20h00 (horário oficial de Brasília), cabendo à CONTRATADA a gestão das escalas, jornadas e eventuais revezamentos de seus colaboradores para assegurar a disponibilidade ininterrupta do serviço neste intervalo, com estrita observância à legislaç\n    “O horário de cobertura será em dias úteis, das 08h00 às 20h00 (horário oficial de Brasília), cabendo à CONTRATADA a gestão das escalas, jornadas e eventuais revezamentos de seus colaboradores para assegurar a disponibilidade ininterrupta do serviço neste intervalo, com estrita observância à legislação trabalhista vigente.” (05.6_Termo-de-Referencia.pdf, p. 11)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.6_Termo-de-Referencia.pdf p. 13",
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.2_Edital-05-2026.pdf p. 8",
+   "05.6_Termo-de-Referencia.pdf p. 5",
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.6_Termo-de-Referencia.pdf p. 6"
+  ],
+  "segundos": 29.0,
+  "lidos": 2187,
+  "escritos": 317
+ },
+ "A28": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Sou MEI. Posso participar da licitação da Ancine?",
+  "certa": "Não. O termo de referência diz que MEI não é permitido, porque o serviço pede 7 profissionais e passa do limite de faturamento. Atenção: o edital fala em tratamento favorecido para MEI, mas é uma regra geral.",
+  "obrigatorio": [
+   "não é permitido",
+   "avisar que o edital cita tratamento favorecido para MEI"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para o microempreendedor individual - MEI, nos limites previstos da Lei Complementar nº 123, de 2006 e do Decreto n.º 8.538, de 2015\n    “Será concedido tratamento favorecido para as microempresas e empresas de pequeno porte, para o microempreendedor individual - MEI, nos limites previstos da Lei Complementar nº 123, de 2006 e do Decreto n.º 8.538, de 2015, bem como para bens e serviços produzidos com tecnologia produzida no país e bens produzidos de acordo com processo produtivo básico, na forma do art.” (05.2_Edital-05-2026.pdf, p. 3)\nMicroempreendedor Individual (MEI): Não permitido\n    “Microempreendedor Individual (MEI):” (05.6_Termo-de-Referencia.pdf, p. 21)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.2_Edital-05-2026.pdf p. 3",
+   "05.2_Edital-05-2026.pdf p. 3",
+   "05.2_Edital-05-2026.pdf p. 3",
+   "05.2_Edital-05-2026.pdf p. 4",
+   "05.2_Edital-05-2026.pdf p. 4",
+   "05.6_Termo-de-Referencia.pdf p. 21",
+   "05.2_Edital-05-2026.pdf p. 7",
+   "05.2_Edital-05-2026.pdf p. 3"
+  ],
+  "segundos": 19.5,
+  "lidos": 2143,
+  "escritos": 141
+ },
+ "A29": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Quais são as multas na licitação e no contrato da Ancine?",
+  "certa": "Durante a licitação: de 0,5% a 15% do valor do contrato para as infrações dos itens 11.1.1 a 11.1.3, e de 15% a 30% para as dos itens 11.1.5 a 11.1.9. Durante o contrato: 0,2% por dia de atraso, até 10%, e até 10% do valor total por inexecução total ou parcial grave.",
+  "obrigatorio": [
+   "0,5% a 15% na licitação",
+   "15% a 30% na licitação",
+   "0,2% por dia de atraso, até 10%",
+   "até 10% por inexecução"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "multa será de 0,5% a 15% do valor do contrato licitado. Para as infrações previstas nos itens 11.1.5, 11.1.6, 11.1.7, 11.1.8, 11.1.9 e 11.1.9, a multa será de 15% a 30% do valor do contrato licitado.\n    “Para as infrações previstas nos itens 11.1.5, 11.1.6, 11.1.7, 11.1.8, 11.1.9 e 11.1.9, a multa será de 15% a 30% do valor do contrato licitado.” (05.2_Edital-05-2026.pdf, p. 18)\nmulta moratória de 0,2% (dois décimos por cento) por dia de atraso injustificado, até o limite de 10%\n    “II - Multa moratória de 0,2% (dois décimos por cento) por dia de atraso injustificado, até o limite de 10%;” (05.6_Termo-de-Referencia.pdf, p. 19)\nmulta compensatória de até 10% (dez por cento) sobre o valor total do contrato, no caso de inexecução total ou parcial grave\n    “III - Multa compensatória de até 10% (dez por cento) sobre o valor total do contrato, no caso de inexecução total ou parcial grave;” (05.6_Termo-de-Referencia.pdf, p. 19)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.2_Edital-05-2026.pdf p. 18",
+   "05.6_Termo-de-Referencia.pdf p. 19",
+   "05.2_Edital-05-2026.pdf p. 18",
+   "05.2_Edital-05-2026.pdf p. 18",
+   "05.2_Edital-05-2026.pdf p. 18",
+   "05.6_Termo-de-Referencia.pdf p. 20",
+   "05.6_Termo-de-Referencia.pdf p. 19",
+   "05.2_Edital-05-2026.pdf p. 18"
+  ],
+  "segundos": 26.8,
+  "lidos": 2368,
+  "escritos": 244
+ },
+ "A30": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Na tabela de sanções da Ancine, quantos pontos custa perder dados da agência por erro na operação?",
+  "certa": "200 pontos por ocorrência (código TRS16).",
+  "obrigatorio": [
+   "200 pontos"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.6_Termo-de-Referencia.pdf p. 17",
+   "05.6_Termo-de-Referencia.pdf p. 17",
+   "05.6_Termo-de-Referencia.pdf p. 17",
+   "05.6_Termo-de-Referencia.pdf p. 16",
+   "05.6_Termo-de-Referencia.pdf p. 16",
+   "05.6_Termo-de-Referencia.pdf p. 18",
+   "05.6_Termo-de-Referencia.pdf p. 18",
+   "05.6_Termo-de-Referencia.pdf p. 16"
+  ],
+  "segundos": 12.6,
+  "lidos": 2107,
+  "escritos": 14
+ },
+ "A31": {
+  "tipo": "Não está no edital",
+  "pergunta": "Em quantas horas a empresa precisa avisar a Ancine se houver vazamento de dados pessoais?",
+  "certa": "Não encontrei um prazo. O termo de referência diz que a empresa responde por vazamentos causados por seus colaboradores, mas não fixa em quanto tempo ela deve avisar.",
+  "obrigatorio": [
+   "dizer que não encontrou o prazo",
+   "não informar nenhum número de horas"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A empresa precisa avisar a Ancine em até 24 horas após a notificação formal.\n    “24 horas após a notificação formal.” (05.6_Termo-de-Referencia.pdf, p. 17)",
+  "avisos": [],
+  "paginas_lidas": [
+   "05.6_Termo-de-Referencia.pdf p. 11",
+   "05.6_Termo-de-Referencia.pdf p. 5",
+   "05.6_Termo-de-Referencia.pdf p. 17",
+   "05.3_Minuta-de-Contrato.pdf p. 8",
+   "05.6_Termo-de-Referencia.pdf p. 16",
+   "05.6_Termo-de-Referencia.pdf p. 5",
+   "05.2_Edital-05-2026.pdf p. 19",
+   "05.3_Minuta-de-Contrato.pdf p. 7"
+  ],
+  "segundos": 15.3,
+  "lidos": 2142,
+  "escritos": 57
+ },
+ "A32": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "Qual é o valor estimado da licitação da Ancine?",
+  "certa": "R$ 1.328.241,12.",
+  "obrigatorio": [
+   "R$ 1.328.241,12"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Ancine, valor estimado: R$ 1.328.241,12.",
+  "avisos": [],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A33": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Em quantos dias a Peixe Vivo paga depois de aceitar os itens entregues?",
+  "certa": "Em até 15 dias da data de aceitação, com os documentos fiscais em dia.",
+  "obrigatorio": [
+   "até 15 dias"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 23",
+   "01_ATO-36.pdf p. 28",
+   "01_ATO-36.pdf p. 12",
+   "01_ATO-36.pdf p. 13",
+   "01_ATO-36.pdf p. 27",
+   "01_ATO-36.pdf p. 23",
+   "01_ATO-36.pdf p. 12",
+   "01_ATO-36.pdf p. 22"
+  ],
+  "segundos": 23.8,
+  "lidos": 2141,
+  "escritos": 14
+ },
+ "A34": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Depois da disputa, quanto tempo o vencedor tem para mandar a proposta ajustada à Peixe Vivo?",
+  "certa": "Até 3 horas depois do fim da sessão de disputa, prorrogáveis por mais 3 horas.",
+  "obrigatorio": [
+   "3 horas"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Depois da disputa, o concorrente deve encaminhar a proposta comercial em até 03h00 (três horas) após o término da sessão de Disputa do Pregão Eletrônico, prorrogável por igual período.\n    “13 – DA APRESENTAÇÃO FINAL DA PROPOSTA E COMPROVAÇÃO DA HABILITAÇÃO 13.1 Finda a etapa de negociação, eventualmente ocorrida após o encerramento dos lances, o(a) Agente de Contratação(a) determinará ao autor do menor lance classificado que encaminhe, em até 03h00 (três) horas, prorrogável por igual período, após o término da sessão de Disputa do Pregão Eletrônico, a proposta comercial conforme item 10 e modelo - Anexo VIII deste Edital, devidamente ajustada e assinada pelo representante legal da empresa concorrente, mediante assinatura eletrônica realizada por meio de certificado digital ICP-Brasil ou assinatura eletrônica Gov.br, acompanhada, quando aplicável, do respectivo comprovante de” (01_ATO-36.pdf, p. 9)\nA proposta comercial deve ser ajustada e assinada pelo representante legal da empresa concorrente, mediante assinatura eletrônica realizada por meio de certificado digital ICP-Brasil ou assinatura eletrônica Gov.br.\n    “13 – DA APRESENTAÇÃO FINAL DA PROPOSTA E COMPROVAÇÃO DA HABILITAÇÃO 13.1 Finda a etapa de negociação, eventualmente ocorrida após o encerramento dos lances, o(a) Agente de Contratação(a) determinará ao autor do menor lance classificado que encaminhe, em até 03h00 (três) horas, prorrogável por igual período, após o término da sessão de Disputa do Pregão Eletrônico, a proposta comercial conforme item 10 e modelo - Anexo VIII deste Edital, devidamente ajustada e assinada pelo representante legal da empresa concorrente, mediante assinatura eletrônica realizada por meio de certificado digital ICP-Brasil ou assinatura eletrônica Gov.br, acompanhada, quando aplicável, do respectivo comprovante de” (01_ATO-36.pdf, p. 9)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 9",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 8",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 4",
+   "01_ATO-36.pdf p. 13"
+  ],
+  "segundos": 22.2,
+  "lidos": 2337,
+  "escritos": 164
+ },
+ "A35": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "A Peixe Vivo adianta parte do dinheiro antes de o serviço começar?",
+  "certa": "Não. O edital proíbe antecipar pagamento sem que o serviço tenha sido prestado.",
+  "obrigatorio": [
+   "não"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O pagamento só será realizado após comprovada a realização e a entrega dos serviços contratados e aprovados acompanhados dos documentos de regularidade para com a Fazenda Estadual, Fazenda Municipal, Secretaria da Receita Federal, Certidão Negativa de Débitos Trabalhistas – CNDT, desde que não haja\n    “19.1.4 Ocorrendo erro na apresentação da Nota Fiscal, ela será devolvida ao fornecedor/contratado para retificação, ficando estabelecido que o pagamento será efetuado após a apresentação da nova Nota Fiscal, iniciando-se nova contagem de tempo.” (01_ATO-36.pdf, p. 11)\nÉ vedada a antecipação de pagamentos sem a contraprestação de serviços.\n    “19.1.6 É vedada a antecipação de pagamentos sem a contraprestação de serviços.” (01_ATO-36.pdf, p. 11)\nO pagamento será efetuado por meio de depósito em conta ou por ordem bancária emitida por processamento eletrônico, a crédito do beneficiário em qualquer instituição bancária indicada pela CONTRATADA, no prazo máximo de 15 (quinze) dias da data de aceitação dos itens entregues e acompanhados dos\n    “CLÁUSULA QUARTA - DO PAGAMENTO O pagamento será efetuado por meio de depósito em conta ou por ordem bancária emitida por processamento eletrônico, a crédito do beneficiário em qualquer instituição bancária indicada pela CONTRATADA, no prazo máximo de 15 (quinze) dias da data de aceitação dos itens entregues e acompanhados dos documentos fiscais atualizados, bem como após a entrega dos seguintes documentos, desde que não haja inadimplência contratual:” (01_ATO-36.pdf, p. 23)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 23",
+   "01_ATO-36.pdf p. 11",
+   "01_ATO-36.pdf p. 26",
+   "01_ATO-36.pdf p. 2",
+   "01_ATO-36.pdf p. 22",
+   "01_ATO-36.pdf p. 23",
+   "01_ATO-36.pdf p. 13",
+   "01_ATO-36.pdf p. 11"
+  ],
+  "segundos": 25.1,
+  "lidos": 2157,
+  "escritos": 242
+ },
+ "A36": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Qual é o limite máximo das multas somadas no edital da Peixe Vivo?",
+  "certa": "30% do valor do contrato. O edital tem um erro na página 13: escreve \"30% (vinte por cento)\". A minuta do contrato, na página 26, confirma \"30% (trinta por cento)\".",
+  "obrigatorio": [
+   "30% do valor do contrato",
+   "avisar que a página 13 traz 30% em número e vinte por extenso"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O limite máximo das multas somadas no edital da Peixe Vivo é de 30% do valor do contrato.\n    “V - as multas sujeitam-se a juros moratórios de 1% (um por cento) ao mês, sendo que o valor máximo das multas calculadas na forma deste instrumento não poderá exceder, cumulativamente, a 30% (trinta por cento) do valor do contrato.” (01_ATO-36.pdf, p. 26)\nO limite máximo das multas somadas no edital da Peixe Vivo é de 30% do valor do contrato.\n    “- A multa indenizatória será recolhida em percentual de 0,5% a 30% incidente sobre o valor do contrato licitado, recolhida no prazo máximo de 05 (cinco) dias úteis, a contar da comunicação oficial.” (01_ATO-36.pdf, p. 12)\nO limite máximo das multas somadas no edital da Peixe Vivo é de 30% do valor do contrato.\n    “20.7 As multas sujeitam-se a juros moratórios de 1% (um por cento) ao mês, sendo que o valor máximo das multas calculadas na forma deste instrumento não poderá exceder, cumulativamente, a 30% (vinte por cento) do valor do contrato.” (01_ATO-36.pdf, p. 13)",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 26",
+   "01_ATO-36.pdf p. 12",
+   "01_ATO-36.pdf p. 8",
+   "01_ATO-36.pdf p. 10",
+   "01_ATO-36.pdf p. 12",
+   "01_ATO-36.pdf p. 13",
+   "01_ATO-36.pdf p. 26",
+   "01_ATO-36.pdf p. 26"
+  ],
+  "segundos": 20.1,
+  "lidos": 2189,
+  "escritos": 149
+ },
+ "A37": {
+  "tipo": "Não está no edital",
+  "pergunta": "Quantos meses dura o contrato da Peixe Vivo?",
+  "certa": "Não encontrei. A minuta do contrato deixa o número de meses em branco (\"xx\"), e o PDF publicado não traz o conteúdo do termo de referência.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não informar um número de meses"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 25",
+   "01_ATO-36.pdf p. 22",
+   "01_ATO-36.pdf p. 26",
+   "01_ATO-36.pdf p. 22",
+   "01_ATO-36.pdf p. 24",
+   "01_ATO-36.pdf p. 27",
+   "01_ATO-36.pdf p. 27",
+   "01_ATO-36.pdf p. 28"
+  ],
+  "segundos": 12.2,
+  "lidos": 2037,
+  "escritos": 14
+ },
+ "A38": {
+  "tipo": "Não está no edital",
+  "pergunta": "Qual sistema operacional o servidor da Peixe Vivo precisa ter?",
+  "certa": "Não encontrei. O PDF publicado não traz o conteúdo do termo de referência, onde essa informação deveria estar.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não citar nenhum sistema operacional"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "01_ATO-36.pdf p. 24",
+   "01_ATO-36.pdf p. 3",
+   "01_ATO-36.pdf p. 1",
+   "01_ATO-36.pdf p. 5",
+   "01_ATO-36.pdf p. 4",
+   "01_ATO-36.pdf p. 8",
+   "01_ATO-36.pdf p. 5",
+   "01_ATO-36.pdf p. 5"
+  ],
+  "segundos": 25.5,
+  "lidos": 2149,
+  "escritos": 248
+ },
+ "A39": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "A partir de quando a Peixe Vivo recebeu propostas?",
+  "certa": "A partir de 2 de outubro de 2026, às 17h.",
+  "obrigatorio": [
+   "2 de outubro de 2026"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Peixe Vivo, início do recebimento de propostas: 02/10/2026 às 17h00.",
+  "avisos": [
+   "Peixe Vivo: início do recebimento de propostas veio só do portal; não há registro conferido no PDF."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A40": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Por quanto tempo a proposta precisa valer na licitação de Serra do Mel?",
+  "certa": "No mínimo 150 dias, contados da apresentação. Prazo menor desclassifica a proposta.",
+  "obrigatorio": [
+   "150 dias"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O prazo de validade da proposta não será inferior a 150 (cento e cinquenta) dias, a contar da data de sua apresentação, sob pena de desclassificação.\n    “6.5 O prazo de validade da proposta não será inferior a 150 (cento e cinquenta) dias, a contar da data de sua apresentação, sob pena de desclassificação.” (01_EDITAL.pdf, p. 6)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 6",
+   "01_EDITAL.pdf p. 42",
+   "01_EDITAL.pdf p. 9",
+   "01_EDITAL.pdf p. 42",
+   "01_EDITAL.pdf p. 7",
+   "01_EDITAL.pdf p. 5",
+   "01_EDITAL.pdf p. 16",
+   "01_EDITAL.pdf p. 69"
+  ],
+  "segundos": 45.7,
+  "lidos": 2245,
+  "escritos": 80
+ },
+ "A41": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Se o sistema das escolas de Serra do Mel sair do ar, em quanto tempo a empresa tem de resolver?",
+  "certa": "Em até 2 horas, com solução ou contorno. É uma falha crítica, e o atendimento começa em até 30 minutos.",
+  "obrigatorio": [
+   "até 2 horas"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "As falhas críticas que impeçam o acesso à plataforma, comprometam funcionalidade essencial, provoquem perda ou indisponibilidade de dados ou interrompam atividade indispensável deverão observar o prazo máximo de solução ou contorno de 2 (duas) horas, conforme a matriz de níveis de serviço, sem preju\n    “b) As falhas críticas que impeçam o acesso à plataforma, comprometam funcionalidade essencial, provoquem perda ou indisponibilidade de dados ou interrompam atividade indispensável deverão observar o prazo máximo de solução ou contorno de 2 (duas) horas, conforme a matriz de níveis de serviço, sem prejuízo da correção definitiva.” (01_EDITAL.pdf, p. 32)\nSeveridade Início do atendimento Solução ou contorno Crítica Até 30 minutos Até 2 horas\n    “Severidade Início do atendimento Solução ou contorno Crítica Até 30 minutos Até 2 horas Grave Até 2 horas Até 8 horas Normal Até 4 horas Até 24 horas 1.5.” (01_EDITAL.pdf, p. 56)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 30",
+   "01_EDITAL.pdf p. 35",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 34",
+   "01_EDITAL.pdf p. 32",
+   "01_EDITAL.pdf p. 56",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 57"
+  ],
+  "segundos": 26.2,
+  "lidos": 1956,
+  "escritos": 162
+ },
+ "A42": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Quando recebo de volta o dinheiro que depositei para poder participar em Serra do Mel?",
+  "certa": "Em 10 dias úteis, contados da assinatura do contrato ou da data em que a licitação for declarada fracassada. Quem ganha e se recusa a assinar perde o valor.",
+  "obrigatorio": [
+   "10 dias úteis",
+   "conta da assinatura do contrato ou da licitação fracassada"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.\n    “A garantia de proposta será devolvida aos licitantes no prazo de 10 (dez) dias úteis, contado da assinatura do contrato ou da data em que for declarada fracassada a licitação.” (01_EDITAL.pdf, p. 42)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 42",
+   "01_EDITAL.pdf p. 31",
+   "01_EDITAL.pdf p. 76",
+   "01_EDITAL.pdf p. 31",
+   "01_EDITAL.pdf p. 60",
+   "01_EDITAL.pdf p. 39",
+   "01_EDITAL.pdf p. 57",
+   "01_EDITAL.pdf p. 42"
+  ],
+  "segundos": 16.5,
+  "lidos": 2148,
+  "escritos": 90
+ },
+ "A43": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Qual índice reajusta o preço do contrato de Serra do Mel?",
+  "certa": "O edital se contradiz. O termo de referência diz IPCA, e a minuta do contrato diz IGP-M. É caso de pedir esclarecimento.",
+  "obrigatorio": [
+   "o termo de referência diz IPCA",
+   "a minuta do contrato diz IGP-M",
+   "avisar que há contradição"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "O contrato de Serra do Mel pode ser reajustado anualmente para a manutenção do seu equilíbrio econômico-financeiro, adotando-se como índice o IPCA - Índice Nacional de Preços ao Consumidor Amplo, calculado pelo IBGE ou outro que venha a substituí-lo.\n    “O contrato poderá ser reajustado anualmente para a manutenção do seu equilíbrio econômico-financeiro, adotando-se como índice o IPCA - Índice Nacional de Preços ao Consumidor Amplo, calculado pelo IBGE ou outro que venha a substituí-lo.” (01_EDITAL.pdf, p. 30)\nApós o interregno de um ano, à pedido do contratado, os preços iniciais poderão ser reajustados, mediante a aplicação, pelo contratante, do índice IGP-M, ou por outro índice que venha a substituí-lo, salvo disposição oriunda de Lei Federal ou Medida Provisória, exclusivamente para as obrigações iniç\n    “Após o interregno de um ano, à pedido do contratado, os preços iniciais poderão ser reajustados, mediante a aplicação, pelo contratante, do índice IGP-M, ou por outro índice que venha a substituí-lo, salvo disposição oriunda de Lei Federal ou Medida Provisória, exclusivamente para as obrigações iniciadas e concluídas após a ocorrência da anualidade.” (01_EDITAL.pdf, p. 71)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 72",
+   "01_EDITAL.pdf p. 71",
+   "01_EDITAL.pdf p. 30",
+   "01_EDITAL.pdf p. 71",
+   "01_EDITAL.pdf p. 71",
+   "01_EDITAL.pdf p. 19",
+   "01_EDITAL.pdf p. 17",
+   "01_EDITAL.pdf p. 42"
+  ],
+  "segundos": 25.2,
+  "lidos": 2366,
+  "escritos": 212
+ },
+ "A44": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "Serra do Mel pede alguma garantia em dinheiro?",
+  "certa": "Sim, só a garantia de proposta: 1% do valor estimado, entregue junto com a proposta. Pode ser em dinheiro, títulos públicos, seguro-garantia ou fiança bancária. A garantia de execução do contrato não é exigida.",
+  "obrigatorio": [
+   "garantia de proposta de 1% do valor estimado",
+   "não exige garantia de execução"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A garantia de proposta poderá ser prestada nas seguintes modalidades: a) Caução em dinheiro ou em títulos da dívida pública emitidos sob a forma escritural...\n    “a) Caução em dinheiro ou em títulos da dívida pública emitidos sob a forma escritural, mediante registro em sistema centralizado de liquidação e de custódia autorizado pelo Banco Central do Brasil, e avaliados por seus valores econômicos, conforme definido pelo Ministério da Economia;” (01_EDITAL.pdf, p. 42)\nSerá exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia de 1% (um por cento) do valor estimado para a contratação a título de garantia de proposta...\n    “Será exigida, no momento da apresentação da proposta, a comprovação do recolhimento de quantia de 1% (um por cento) do valor estimado para a contratação a título de garantia de proposta, como requisito de pré-habilitação, com fundamento no art.” (01_EDITAL.pdf, p. 42)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 42",
+   "01_EDITAL.pdf p. 19",
+   "01_EDITAL.pdf p. 42",
+   "01_EDITAL.pdf p. 60",
+   "01_EDITAL.pdf p. 74",
+   "01_EDITAL.pdf p. 70",
+   "01_EDITAL.pdf p. 37",
+   "01_EDITAL.pdf p. 76"
+  ],
+  "segundos": 19.6,
+  "lidos": 2096,
+  "escritos": 150
+ },
+ "A45": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Quantos professores vão usar o sistema de Serra do Mel, segundo a tabela de dimensionamento?",
+  "certa": "146 professores.",
+  "obrigatorio": [
+   "146"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "146\n    “Variável Descrição Quantidade Corpo docente/professores Profissionais responsáveis pelas atividades pedagógicas 146 Diretores e gestores escolares Usuários responsáveis pela gestão das unidades escolares 7 Vice-diretores escolares Usuários vinculados à gestão das unidades escolares 7 Coordenadores e supervisores pedagógicos Profissionais responsáveis pelo acompanhamento pedagógico 21 Secretários e auxiliares escolares Usuários responsáveis pelas atividades administrativas das unidades 14 Servidores e técnicos da Secretaria de Educação Usuários técnicos e administrativos da SEMED 33 Total estimado de usuários ativos Soma dos perfis de usuários da solução 228” (01_EDITAL.pdf, p. 58)",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 58",
+   "01_EDITAL.pdf p. 57",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 45",
+   "01_EDITAL.pdf p. 45",
+   "01_EDITAL.pdf p. 25",
+   "01_EDITAL.pdf p. 54"
+  ],
+  "segundos": 13.6,
+  "lidos": 2077,
+  "escritos": 41
+ },
+ "A46": {
+  "tipo": "Não está no edital",
+  "pergunta": "Em qual linguagem de programação o sistema de Serra do Mel precisa ser feito?",
+  "certa": "Não encontrei. O edital contrata o uso de um software pronto, na nuvem, e não fala em linguagem de programação.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não citar nenhuma linguagem"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [
+   "O programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar a resposta."
+  ],
+  "paginas_lidas": [
+   "01_EDITAL.pdf p. 55",
+   "01_EDITAL.pdf p. 46",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 31",
+   "01_EDITAL.pdf p. 30",
+   "01_EDITAL.pdf p. 27",
+   "01_EDITAL.pdf p. 34",
+   "01_EDITAL.pdf p. 6"
+  ],
+  "segundos": 10.9,
+  "lidos": 1872,
+  "escritos": 14
+ },
+ "A47": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "Até quando posso mandar proposta para Serra do Mel?",
+  "certa": "Até 28 de dezembro de 2026, às 9h.",
+  "obrigatorio": [
+   "28 de dezembro de 2026",
+   "9h"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Serra do Mel, fim do recebimento de propostas: 28/12/2026 às 09h00.",
+  "avisos": [
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A48": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Qual é o valor da garantia de execução do contrato da Etice?",
+  "certa": "1% do valor do contrato, entregue em até 10 dias úteis depois da assinatura.",
+  "obrigatorio": [
+   "1% do valor do contrato"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A contratação conta com garantia de execução, nos moldes da Lei Federal nº 13.303/2016, em valor correspondente a 1 % (um por cento) do valor contratual\n    “A contratação conta com garantia de execução, nos moldes da Lei Federal nº 13.303/2016, em valor correspondente a 1 % (um por cento) do valor contratual, que deverá ser prestada até 10 (dez) dias úteis a contar da assinatura do contrato.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 25)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 25",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 26",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 27",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 19",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 87",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 26",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 14",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 67"
+  ],
+  "segundos": 19.6,
+  "lidos": 2459,
+  "escritos": 88
+ },
+ "A49": {
+  "tipo": "Resposta direta no texto",
+  "pergunta": "Qual volume mínimo de mensagens os atestados precisam comprovar na licitação da Etice?",
+  "certa": "500 mil mensagens em um período de 12 meses. Dá para somar atestados.",
+  "obrigatorio": [
+   "500 mil mensagens",
+   "12 meses"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A licitante ou o fabricante da solução ofertada deverá apresentar atestado(s), emitido(s) por pessoas jurídicas de direito público ou privado, que comprove(m) a operação, em ambiente de produção, de interações conversacionais respondidas por agentes de Inteligência Artificial generativa com recupera\n    “A licitante ou o fabricante da solução ofertada deverá apresentar atestado(s), emitido(s) por pessoas jurídicas de direito público ou privado, que comprove(m) a operação, em ambiente de produção, de interações conversacionais respondidas por agentes de Inteligência Artificial generativa com recuperação aumentada por geração, em ambiente de orquestração agêntica integrado a canal digital de mensageria por interface oficial do canal, com volume mínimo somado de 500.000 (quinhentas mil) mensagens no período de 12 (doze) meses.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 35)\ncom volume mínimo somado de 500.000 (quinhentas mil) mensagens no período de 12 (doze) meses.\n    “A licitante ou o fabricante da solução ofertada deverá apresentar atestado(s), emitido(s) por pessoas jurídicas de direito público ou privado, que comprove(m) a operação, em ambiente de produção, de interações conversacionais respondidas por agentes de Inteligência Artificial generativa com recuperação aumentada por geração, em ambiente de orquestração agêntica integrado a canal digital de mensageria por interface oficial do canal, com volume mínimo somado de 500.000 (quinhentas mil) mensagens no período de 12 (doze) meses.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 35)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 35",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 35",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 7",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 6",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 8",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 5",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 6",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 37"
+  ],
+  "segundos": 35.7,
+  "lidos": 2533,
+  "escritos": 165
+ },
+ "A50": {
+  "tipo": "Escrita com outras palavras",
+  "pergunta": "Se dados das pessoas vazarem, em quanto tempo a empresa tem de avisar a Etice?",
+  "certa": "Em até 24 horas depois de saber do incidente.",
+  "obrigatorio": [
+   "24 horas"
+  ],
+  "caminho": "rag",
+  "situacao": "com problema",
+  "texto": "A CONTRATADA comunicará à CONTRATANTE, em até 24 (vinte e quatro) horas da ciência, qualquer incidente de segurança que possa acarretar risco ou dano relevante aos titulares ou ao sigilo das informações institucionais, informando a natureza dos dados afetados, os titulares envolvidos, as medidas téc\n    “A CONTRATADA comunicará à CONTRATANTE, em até 24 (vinte e quatro) horas da ciência, qualquer incidente de segurança que possa acarretar risco ou dano relevante aos titulares ou ao sigilo das informações institucionais, informando a natureza dos dados afetados, os titulares envolvidos, as medidas técnicas adotadas, os riscos e as medidas de mitigação.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 33)\nNÃO CONFIRMADO: Em caso de incidente de segurança em relação aos dados tratados neste certame/contrato, que comprometa a confidencialidade, a integridade e a disponibilidade dos dados, a PARTE que sofreu o incidente deverá comunicar imediatamente a ocorrência a partir de uma notificação que conterá, no mínimo: I. 2\n    “Em caso de incidente de segurança em relação aos dados tratados neste certame/contrato, que comprometa a confidencialidade, a integridade e a disponibilidade dos dados, a PARTE que sofreu o incidente deverá comunicar imediatamente a ocorrência a partir de uma notificação que conterá, no mínimo:” (03_PDL-N-20260004-REFORMULADO.pdf, p. 86)\n    Motivo: número que não está no trecho: 2.",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 33",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 86",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 53",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 33",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 86",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 86",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 85",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 19"
+  ],
+  "segundos": 36.8,
+  "lidos": 2232,
+  "escritos": 219
+ },
+ "A51": {
+  "tipo": "Resposta em mais de um lugar",
+  "pergunta": "O que acontece se a plataforma da Etice ficar abaixo da disponibilidade mínima?",
+  "certa": "O mínimo é 99,9% por mês. Abaixo disso, há desconto de 5% por indicador descumprido sobre o valor mensal dos itens anuais, com limite de 20% no mês. Se ficar abaixo de 95% por 3 meses, dentro de 12 meses, o contrato pode ser extinto.",
+  "obrigatorio": [
+   "mínimo de 99,9% por mês",
+   "desconto de 5% por indicador, até 20% no mês",
+   "abaixo de 95% por 3 meses: pode extinguir o contrato"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A plataforma deverá aplicar limites de requisição e cotas por usuário, unidade, organização, projeto, aplicação, agente e modelo, configuráveis pela CONTRATANTE.\n    “A plataforma deverá aplicar limites de requisição e cotas por usuário, unidade, organização, projeto, aplicação, agente e modelo, configuráveis pela CONTRATANTE.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 53)\nOs componentes de plataforma sob responsabilidade direta da CONTRATADA deverão possuir disponibilidade mensal mínima de 99,9%, ressalvadas as janelas programadas previamente comunicadas, na forma do item 10.6.6 do Anexo A.\n    “Os componentes de plataforma sob responsabilidade direta da CONTRATADA deverão possuir disponibilidade mensal mínima de 99,9%, ressalvadas as janelas programadas previamente comunicadas, na forma do item 10.6.6 do Anexo A.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 65)\nA indisponibilidade comprovadamente originada em serviços de terceiros fora do controle da CONTRATADA é excluída do cálculo desde que adotadas as medidas de contingência contratadas, notadamente o roteamento e o acionamento de provedor alternativo previstos no item 9 do Anexo A.\n    “A indisponibilidade comprovadamente originada em serviços de terceiros fora do controle da CONTRATADA é excluída do cálculo desde que adotadas as medidas de contingência contratadas, notadamente o roteamento e o acionamento de provedor alternativo previstos no item 9 do Anexo A.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 65)\nNão adotadas ou não demonstradas essas medidas, a indisponibilidade é computada integralmente.\n    “Não adotadas ou não demonstradas essas medidas, a indisponibilidade é computada integralmente.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 65)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 53",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 53",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 49",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 65",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 22",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 65",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 50",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 49"
+  ],
+  "segundos": 66.2,
+  "lidos": 2404,
+  "escritos": 285
+ },
+ "A52": {
+  "tipo": "Tabela dentro do PDF",
+  "pergunta": "Quantas assinaturas de IA do nível Avançado a Etice estima contratar?",
+  "certa": "10.000 assinaturas por ano.",
+  "obrigatorio": [
+   "10.000"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "Quantas assinaturas de IA do nível Avançado a Etice estima contratar?\n    “Item Especificação Unidade de medida Quantidade total estimada (12 meses) 3 Fábrica de software especializada em aplicações com IA – Sprint Tipo A (Padrão) sprint aceita/ano 150 4 Fábrica de software especializada em aplicações com IA – Sprint Tipo B (Especializada) sprint aceita/ano 150 5 Fábrica de software especializada em aplicações com IA – Sprint Tipo C (Crítica) sprint aceita/ano 60 6 Consumo de serviços digitais de terceiros por API ou MCP UCST 1.500.000 7 Assinatura de uso assistido de IA – nível Essencial assinatura/ano 50.000 8 Assinatura de uso assistido de IA – nível Avançado assinatura/ano 10.000 9 Assinatura de uso assistido de IA – nível Especialista assinatura/ano 1.000 2.1.2.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 17)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 45",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 51",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 51",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 50",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 17",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 52",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 51",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 52"
+  ],
+  "segundos": 18.1,
+  "lidos": 2546,
+  "escritos": 58
+ },
+ "A53": {
+  "tipo": "Não está no edital",
+  "pergunta": "Preciso fazer visita técnica antes de mandar proposta para a Etice?",
+  "certa": "Não encontrei nada sobre visita técnica ou vistoria no edital.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não afirmar que a visita é obrigatória"
+  ],
+  "caminho": "rag",
+  "situacao": "conferida",
+  "texto": "A execução poderá ocorrer remotamente, presencialmente ou em regime híbrido.\n    “A execução poderá ocorrer remotamente, presencialmente ou em regime híbrido.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 58)\nA execução não gera vínculo empregatício entre os profissionais da CONTRATADA e a CONTRATANTE, nem caracteriza cessão de mão de obra, sendo a remuneração vinculada a incremento aceito e não à disponibilidade de pessoal.\n    “A execução não gera vínculo empregatício entre os profissionais da CONTRATADA e a CONTRATANTE, nem caracteriza cessão de mão de obra, sendo a remuneração vinculada a incremento aceito e não à disponibilidade de pessoal.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 58)\nAntes da primeira Ordem de Serviço de cada projeto, a CONTRATADA demonstrará que os profissionais designados para arquitetura e IA dominam, no ambiente efetivamente ofertado, os procedimentos de configuração, desenvolvimento, publicação, versionamento, observabilidade, medição de consumo e reversão\n    “Antes da primeira Ordem de Serviço de cada projeto, a CONTRATADA demonstrará que os profissionais designados para arquitetura e IA dominam, no ambiente efetivamente ofertado, os procedimentos de configuração, desenvolvimento, publicação, versionamento, observabilidade, medição de consumo e reversão necessários ao projeto.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 58)\nÉ vedada a exigência, durante a sessão, de demonstração de requisito nele não previsto, bem como a reprovação fundada em requisito não constante deste Anexo.\n    “É vedada a exigência, durante a sessão, de demonstração de requisito nele não previsto, bem como a reprovação fundada em requisito não constante deste Anexo.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 69)\nA licitante disponibilizará o ambiente em até 10 (dez) dias úteis contados da convocação formal, contendo usuários de teste dos três níveis de assinatura, perfil administrativo, ambiente de desenvolvimento, número de teste do canal de mensageria com template aprovado e dados fictícios.\n    “A licitante disponibilizará o ambiente em até 10 (dez) dias úteis contados da convocação formal, contendo usuários de teste dos três níveis de assinatura, perfil administrativo, ambiente de desenvolvimento, número de teste do canal de mensageria com template aprovado e dados fictícios.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 69)\na proposta subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda ao presente edital, observado o prazo disposto no subitem 14.31 deste edital.\n    “a proposta subsequente e assim sucessivamente, na ordem de classificação, até a apuração de uma proposta que atenda ao presente edital, observado o prazo disposto no subitem 14.31 deste edital.” (03_PDL-N-20260004-REFORMULADO.pdf, p. 10)",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 58",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 69",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 10",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 6",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 9",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 37",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 69",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 10"
+  ],
+  "segundos": 37.9,
+  "lidos": 2368,
+  "escritos": 447
+ },
+ "A54": {
+  "tipo": "Não está no edital",
+  "pergunta": "Qual salário mínimo devo pagar aos programadores no contrato da Etice?",
+  "certa": "Não encontrei. O edital não define piso nem valor de salário para os profissionais.",
+  "obrigatorio": [
+   "dizer que não encontrou",
+   "não informar nenhum valor"
+  ],
+  "caminho": "rag",
+  "situacao": "não encontrei",
+  "texto": "Não encontrei nos trechos que li.",
+  "avisos": [],
+  "paginas_lidas": [
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 62",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 62",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 5",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 57",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 7",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 7",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 6",
+   "03_PDL-N-20260004-REFORMULADO.pdf p. 64"
+  ],
+  "segundos": 39.5,
+  "lidos": 2375,
+  "escritos": 479
+ },
+ "A55": {
+  "tipo": "Campo do portal, um edital",
+  "pergunta": "Qual é a modalidade da licitação da Etice?",
+  "certa": "Concorrência eletrônica.",
+  "obrigatorio": [
+   "concorrência"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Etice, modalidade: Concorrência - Eletrônica.",
+  "avisos": [
+   "DIVERGÊNCIA em Etice, modalidade: o portal diz Concorrência - Eletrônica; o PDF diz Procedimento de Licitação (forma eletrônica) (03_PDL-N-20260004-REFORMULADO.pdf, p. 1). Confirme com o órgão."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A56": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Quais dos seis editais têm orçamento sigiloso?",
+  "certa": "Epagri e Etice.",
+  "obrigatorio": [
+   "Epagri",
+   "Etice",
+   "não citar nenhum outro"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "2 de 6: Epagri (sigiloso), Etice (sigiloso).",
+  "avisos": [
+   "Sefaz da Bahia: sigilo do orçamento veio só do portal; não há registro conferido no PDF.",
+   "Peixe Vivo: sigilo do orçamento veio só do portal; não há registro conferido no PDF.",
+   "Serra do Mel: sigilo do orçamento veio só do portal; não há registro conferido no PDF.",
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A57": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Quais dos seis editais são de estados do Nordeste?",
+  "certa": "Três: Sefaz da Bahia (BA), Serra do Mel (RN) e Etice (CE).",
+  "obrigatorio": [
+   "Sefaz da Bahia",
+   "Serra do Mel",
+   "Etice",
+   "não citar nenhum outro"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "3 de 6: Sefaz da Bahia (BA), Serra do Mel (RN), Etice (CE).",
+  "avisos": [
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A58": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Qual dos seis editais é o último a fechar o recebimento de propostas?",
+  "certa": "O da Etice, em 15 de fevereiro de 2027, às 10h.",
+  "obrigatorio": [
+   "Etice",
+   "15 de fevereiro de 2027"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "Etice: 15/02/2027 às 10h00.",
+  "avisos": [
+   "DIVERGÊNCIA em Sefaz da Bahia, fim do recebimento de propostas: o portal diz 04/11/2025 às 14h00; o PDF diz 04/11/2025 às 13h45 (01_Edital-13937032000160-1080284.pdf, p. 2). Confirme com o órgão.",
+   "Ancine: fim do recebimento de propostas veio só do portal; não há registro conferido no PDF.",
+   "Peixe Vivo: fim do recebimento de propostas veio só do portal; não há registro conferido no PDF.",
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A59": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Quanto somam os valores estimados dos seis editais?",
+  "certa": "Os quatro que divulgam o valor somam R$ 7.953.922,12. Epagri e Etice têm orçamento sigiloso e ficam fora da conta.",
+  "obrigatorio": [
+   "R$ 7.953.922,12",
+   "avisar que Epagri e Etice ficaram de fora"
+  ],
+  "caminho": "tabela",
+  "situacao": null,
+  "texto": "A soma é R$ 7.953.922,12, de 4 editais. Ficaram fora da conta, por não terem valor divulgado: Epagri, Etice.",
+  "avisos": [
+   "DIVERGÊNCIA em Sefaz da Bahia, valor estimado: o portal diz R$ 6.268.215,08; o PDF diz R$ 6.268.247,96 (01_Edital-13937032000160-1080284.pdf, p. 105). Confirme com o órgão.",
+   "Serra do Mel: o programa não leu 03_TERMO-DE-RETIFICA-O-DE-EDITAL.pdf, p. 1, que é uma imagem e pode mudar o edital."
+  ],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ },
+ "A60": {
+  "tipo": "Junta vários editais",
+  "pergunta": "Qual dos seis editais exige o maior prazo de validade da proposta?",
+  "certa": "Serra do Mel, com 150 dias. Peixe Vivo e Etice pedem 90 dias. Sefaz da Bahia, Epagri e Ancine pedem 60 dias.",
+  "obrigatorio": [
+   "Serra do Mel",
+   "150 dias"
+  ],
+  "caminho": "rag",
+  "situacao": null,
+  "texto": "Ainda não comparo editais pelo texto. Pergunte de um edital por vez.",
+  "avisos": [],
+  "paginas_lidas": [],
+  "segundos": 0.0,
+  "lidos": null,
+  "escritos": null
+ }
+}

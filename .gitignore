@@ -1,0 +1,20 @@
+# Anotações locais e segredos
+.local/
+.env
+
+# Editais baixados: trazem nomes de pessoas. No repositório vai só o link oficial.
+dados/pdf/
+dados/texto/
+*.pdf
+*.sqlite
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Modelos baixados
+modelos/
+
+# Ajustes do assistente neste computador, com caminho pessoal e skill de terceiros
+.claude/

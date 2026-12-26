@@ -1,0 +1,378 @@
+[
+ {
+  "pergunta": "a Epagri é de que estado mesmo?",
+  "caminho": "tabela",
+  "campo": "uf",
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "Preciso saber em qual UF fica o órgão do edital Peixe Vivo.",
+  "caminho": "tabela",
+  "campo": "uf",
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "em que cidade fica a Etice",
+  "caminho": "tabela",
+  "campo": "municipio",
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "Qual o município do órgão responsável pelo edital de Serra do Mel?",
+  "caminho": "tabela",
+  "campo": "municipio",
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "Ancine é pregão ou concorrência?",
+  "caminho": "tabela",
+  "campo": "modalidade",
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "Qual a modalidade de licitação adotada no Peixe Vivo?",
+  "caminho": "tabela",
+  "campo": "modalidade",
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "me diz a modalidade do edital da Sefaz da Bahia",
+  "caminho": "tabela",
+  "campo": "modalidade",
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "A partir de quando a Epagri começa a receber propostas?",
+  "caminho": "tabela",
+  "campo": "abertura_propostas",
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "Sefaz da Bahia, que dia abre o recebimento das propostas",
+  "caminho": "tabela",
+  "campo": "abertura_propostas",
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "Gostaria de confirmar a data e o horário de início do recebimento de propostas do edital de Serra do Mel, por favor.",
+  "caminho": "tabela",
+  "campo": "abertura_propostas",
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "até que horas dá pra mandar proposta na Etice?",
+  "caminho": "tabela",
+  "campo": "encerramento_propostas",
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "Quando termina o prazo para envio de propostas da Ancine?",
+  "caminho": "tabela",
+  "campo": "encerramento_propostas",
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "qual o ultimo dia pra cadastrar proposta no Peixe Vivo",
+  "caminho": "tabela",
+  "campo": "encerramento_propostas",
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "quanto é o valor total estimado de Serra do Mel?",
+  "caminho": "tabela",
+  "campo": "valor_estimado",
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "Etice: valor estimado da contratação",
+  "caminho": "tabela",
+  "campo": "valor_estimado",
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "O orçamento da Sefaz da Bahia é sigiloso ou está aberto?",
+  "caminho": "tabela",
+  "campo": "orcamento_sigiloso",
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "Qual dos editais tem o maior valor estimado?",
+  "caminho": "tabela",
+  "campo": "valor_estimado",
+  "editais": []
+ },
+ {
+  "pergunta": "soma ai o valor estimado de todos os editais",
+  "caminho": "tabela",
+  "campo": "valor_estimado",
+  "editais": []
+ },
+ {
+  "pergunta": "Quantos desses editais são pregão eletrônico?",
+  "caminho": "tabela",
+  "campo": "modalidade",
+  "editais": []
+ },
+ {
+  "pergunta": "qual edital fecha primeiro o recebimento de propostas",
+  "caminho": "tabela",
+  "campo": "encerramento_propostas",
+  "editais": []
+ },
+ {
+  "pergunta": "Liste os editais pela data de início do recebimento de propostas, do mais antigo para o mais recente.",
+  "caminho": "tabela",
+  "campo": "abertura_propostas",
+  "editais": []
+ },
+ {
+  "pergunta": "Tem algum edital de órgão do Nordeste? Me mostra o estado de cada um",
+  "caminho": "tabela",
+  "campo": "uf",
+  "editais": []
+ },
+ {
+  "pergunta": "quais editais estão com orçamento sigiloso?",
+  "caminho": "tabela",
+  "campo": "orcamento_sigiloso",
+  "editais": []
+ },
+ {
+  "pergunta": "Me passa a cidade do órgão de cada edital da lista",
+  "caminho": "tabela",
+  "campo": "municipio",
+  "editais": []
+ },
+ {
+  "pergunta": "entre Epagri e Ancine, qual tem o valor total estimado mais alto?",
+  "caminho": "tabela",
+  "campo": "valor_estimado",
+  "editais": []
+ },
+ {
+  "pergunta": "Qual o valor da multa por atraso na entrega no edital da Sefaz da Bahia?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "por quantos dias a proposta tem que ficar válida na Epagri?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "Ancine: prazo pra pedir impugnação do edital",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "Qual é o valor da garantia contratual exigida no Peixe Vivo?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "Em Serra do Mel, qual o prazo de pagamento depois que a nota fiscal é entregue?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "o que precisa vir escrito na proposta de preços da Etice",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "quanto tempo dura o contrato da Sefaz da Bahia e dá pra prorrogar?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "Quais modalidades de garantia a Epagri aceita: seguro, fiança, caução?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "De qual dotação orçamentária sai o dinheiro do contrato da Ancine?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "empresa de outro estado precisa de visto no conselho pra participar do Peixe Vivo?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "Qual a diferença mínima de valor entre os lances no edital de Serra do Mel?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "A partir de que data os preços da Etice podem ser reajustados, e por qual índice?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "Em que situações uma proposta é desclassificada por preço inexequível no edital da Sefaz da Bahia?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "qual a data limite pra mandar pedido de esclarecimento na Epagri",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "Depois da abertura da sessão, quanto tempo o licitante tem para enviar a proposta ajustada na Ancine?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "Peixe Vivo pede patrimônio líquido mínimo de quantos por cento do valor estimado?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "certidão negativa do estado é obrigatória em Serra do Mel?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "serra-do-mel"
+  ]
+ },
+ {
+  "pergunta": "posso mandar uma proposta só pra um dos lotes da Etice ou tem que cotar tudo",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "etice-ce"
+  ]
+ },
+ {
+  "pergunta": "Quais atestados de capacidade técnica a Sefaz da Bahia exige?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "sefaz-ba"
+  ]
+ },
+ {
+  "pergunta": "a Epagri deixa subcontratar parte do serviço?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "epagri"
+  ]
+ },
+ {
+  "pergunta": "Explique como funcionam o recurso administrativo e a manifestação de intenção de recorrer no edital da Ancine.",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "ancine"
+  ]
+ },
+ {
+  "pergunta": "consorcio pode participar do Peixe Vivo?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": [
+   "peixe-vivo"
+  ]
+ },
+ {
+  "pergunta": "Qual edital cobra a multa mais alta por descumprimento do contrato?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": []
+ },
+ {
+  "pergunta": "Compare o prazo de validade da proposta exigido em cada edital",
+  "caminho": "rag",
+  "campo": null,
+  "editais": []
+ },
+ {
+  "pergunta": "quais editais exigem visita técnica antes da licitação?",
+  "caminho": "rag",
+  "campo": null,
+  "editais": []
+ }
+]
