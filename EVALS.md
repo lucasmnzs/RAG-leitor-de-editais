@@ -1,6 +1,6 @@
 # Avaliações
 
-**Situação:** busca, roteamento e a primeira versão da resposta medidos nas perguntas de ajuste. A versão atual da resposta e a citação: **não medidas ainda**. O teste final não rodou.
+**Situação:** busca, roteamento e duas versões da resposta medidos nas perguntas de ajuste. Se a citação sustenta cada frase: **não medido ainda**. O teste final não rodou.
 
 A busca está em [RETRIEVAL](RETRIEVAL.md). Aqui está o **roteamento**: a escolha entre a tabela do portal e o texto do edital.
 
@@ -78,7 +78,40 @@ O Lucas ainda não revisou essas notas. Elas estão em `resposta/notas-ajuste-v1
 **A conferência automática deixou passar erros.** Os 10 errados apareceram como "conferida". Ela só vê se a página existe e se os números estão no trecho.
 Em A31, o modelo disse "24 horas" para avisar um vazamento. O número existe no trecho, mas fala de outra coisa.
 
-A versão atual escreve uma resposta curta e direta antes das fontes e barra a repetição da pergunta. **Não medida ainda.**
+A versão atual escreve uma resposta curta e direta antes das fontes e barra a repetição da pergunta.
+
+## A resposta escrita, versão atual
+
+**28 de 49 saíram certas e completas**, contra 24 na primeira. O Claude deu as notas, e o Lucas ainda não revisou.
+Elas estão em `resposta/notas-ajuste-v2.json`, e as respostas, sem dados pessoais, em `resposta/respostas-ajuste-v2.json`.
+
+| Nota | Primeira | Atual |
+|---|---|---|
+| Certa e completa | 24 | 28 |
+| Incompleta | 11 | 9 |
+| Errada | 10 | 11 |
+| Recusou, mas a resposta existia | 3 | 0 |
+| Compara editais pelo texto, o que ele ainda não faz | 1 | 1 |
+
+| Tipo | Primeira | Atual |
+|---|---|---|
+| Resposta direta no texto | 11 de 12 | 11 de 12 |
+| Escrita com outras palavras | 4 de 9 | 4 de 9 |
+| Resposta em mais de um lugar | 2 de 12 | 3 de 12 |
+| Tabela dentro do PDF | 1 de 6 | 4 de 6 |
+| Não está no edital | 6 de 9 | 6 de 9 |
+| Junta vários editais | 0 de 1 | 0 de 1 |
+
+**O ganho é pequeno.** Cinco respostas passaram a certas e uma deixou de ser. São as mesmas perguntas usadas para ajustar, então isso não prova melhora em edital novo.
+
+**O que ainda falha:**
+
+- **Erro com cara de certo.** Das 11 erradas, 7 apareceram como "conferida". O aviso pegou 4, mas também marcou 3 respostas certas.
+- **O caso mais grave é a A03.** O programa disse que a visita à Ancine é obrigatória, e ela é facultativa.
+- **Regras espalhadas.** Só 3 de 12 saíram completas.
+- **Texto cortado.** Em 4 respostas, uma frase longa terminou com letras chinesas. Suspeita: o limite de tamanho corta a escrita do modelo no meio.
+
+A resposta típica levou 28 segundos (de 12 a 60).
 
 ## Como repetir
 

@@ -64,18 +64,18 @@ São 100 perguntas com gabarito: 60 para ajustar o programa e 40 guardadas para 
 | Escolher o caminho certo | 56 de 60 frases inéditas |
 | Trazer todos os trechos necessários | 29 de 40 perguntas de ajuste |
 | Resposta certa e completa, primeira versão | 24 de 49 perguntas de ajuste |
-| Resposta certa e completa, versão atual | não medido ainda |
+| Resposta certa e completa, versão atual | 28 de 49 perguntas de ajuste |
 | Teste final, nos quatro editais guardados | não rodou ainda |
 
 **Onde ele falha:** regras espalhadas em mais de um lugar e tabelas dentro do PDF. A conferência por código pega número trocado,
-mas **não** pega interpretação errada nem resposta incompleta. Confira sempre a página citada.
+mas **não** pega interpretação errada nem resposta incompleta: das 11 respostas erradas, 7 passaram como conferidas. Confira sempre a página citada.
 
 Os detalhes estão em [EVALS](EVALS.md) e [RETRIEVAL](RETRIEVAL.md).
 
 ## Como rodar
 
 **Você precisa de:** Python 3.12 ou mais novo, [Ollama](https://ollama.com/download) aberto e perto de 4 GB livres em disco para os modelos.
-Testado no Windows 11, com 16 GB de memória e uma placa RX 580. Nela, a resposta típica da primeira versão levou 23 segundos (de 7,5 a 66). Sem placa de vídeo, não foi testado.
+Testado no Windows 11, com 16 GB de memória e uma placa RX 580. Nela, a resposta típica levou 28 segundos (de 12 a 60). Sem placa de vídeo, não foi testado.
 
 ```
 pip install -r requirements.txt
